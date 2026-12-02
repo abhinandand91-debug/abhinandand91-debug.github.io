@@ -1,168 +1,104 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=JetBrains+Mono:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="game.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abhinandan Dharmadhikari — Senior Full-Stack Game Developer</title>
+  <meta name="description" content="Full-stack game developer: Unity client, real-time networking, Node.js servers, native SDKs and performance tools. 10+ years in C#.">
+  <meta property="og:title" content="Abhinandan Dharmadhikari — Senior Full-Stack Game Developer">
+  <meta property="og:description" content="Tap once and follow the request through the whole game stack.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://abhinandand91-debug.github.io/">
+  <meta property="og:image" content="https://abhinandand91-debug.github.io/assets/profile.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Boot intro -->
-  <div id="boot" class="boot">
-    <div class="boot-frame">
-      <div class="boot-head"><span>PERSONNEL DATABASE</span><span>NODE: IN-01</span></div>
-      <div class="boot-status"><span class="dot"></span><span id="boot-msg">INITIALIZING SYSTEM...</span><span class="muted" id="boot-q">QUERY: #000000</span></div>
-      <div class="boot-search">
-        <label>SEARCH QUERY</label>
-        <div class="boot-input"><span id="boot-type"></span><span class="caret">_</span></div>
-      </div>
-      <pre id="boot-log" class="boot-log"></pre>
-    </div>
-    <div class="boot-skip">ENTER / SPACE / CLICK — SKIP</div>
-  </div>
-
-  <div class="bg-grid"></div>
-  <div class="scanlines"></div>
-
-  <header class="nav">
-    <a href="#profile" class="brand"><span id="nav-name"></span><b id="nav-role"></b></a>
-    <nav id="nav-links">
-      <a href="#profile"><i>01</i> PROFILE</a>
-      <a href="#projects"><i>02</i> PROJECTS</a>
-      <a href="#experience"><i>03</i> EXPERIENCE</a>
-      <a href="#stack"><i>04</i> STACK</a>
-      <a href="#education"><i>05</i> EDUCATION</a>
-      <a href="#arcade"><i>06</i> ARCADE</a>
-      <a href="#contact"><i>07</i> CONTACT</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="#hero">AD<span>/stack</span></a>
+    <nav aria-label="Sections">
+      <a href="#client" data-l="client">Client</a>
+      <a href="#network" data-l="network">Network</a>
+      <a href="#server" data-l="server">Server</a>
+      <a href="#platform" data-l="platform">Platform</a>
+      <a href="#tools" data-l="tools">Tools</a>
+      <a href="#career">Career</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <button class="xp" id="xp" title="Your progress: open the quest log"><span id="xp-lv">LV 1</span><span class="xp-bar"><i id="xp-fill"></i></span><span id="xp-title" class="xp-title">VISITOR</span></button>
-    <button class="con-btn" id="con-btn" title="Open console (~)">›_</button>
-    <a class="btn btn-solid btn-sm cv-link" download>CV ↓</a>
+    <a class="btn solid cv" download>Résumé ↓</a>
   </header>
 
-  <aside class="gauge" aria-hidden="true">
-    <span class="gauge-label">SYS_SCROLL</span>
-    <div class="gauge-bar"><div class="gauge-ticks"></div><div id="gauge-fill" class="gauge-fill"></div><span id="gauge-pct">000%</span></div>
-    <span id="gauge-sec" class="gauge-label">PROFILE</span>
-  </aside>
-
-  <main>
-    <section id="profile" class="hero">
-      <div class="hero-text">
-        <div class="eyebrow">PLAYER_PROFILE <span class="online"><span class="dot"></span> ONLINE</span></div>
-        <div class="hero-id">
-          <figure class="hero-photo frame" id="hero-photo" hidden><img alt="" /><figcaption>PROFILE_IMAGE // 001</figcaption></figure>
-          <p class="hi">HI, I'M</p>
+  <main id="main">
+    <section id="hero" class="hero">
+      <div class="intro">
+        <div class="who">
+          <img id="photo" alt="" width="64" height="64">
+          <div><strong id="name"></strong><span id="role"></span></div>
         </div>
-        <h1 id="hero-name"></h1>
-        <p class="role"><span id="hero-role"></span><span class="caret">|</span></p>
-        <p class="tagline" id="hero-tagline"></p>
-        <p class="langs" id="hero-loc"></p>
-        <p class="langs" id="hero-langs"></p>
-        <div class="actions">
-          <a class="btn btn-solid cv-link" download>DOWNLOAD CV ↓</a>
-          <a class="btn" href="#projects">VIEW PROJECTS ▸</a>
-          <a class="btn btn-ghost" href="#contact">GET IN TOUCH ◌</a>
+        <h1>One tap.<br>I build <em>everything</em><br>it travels through.</h1>
+        <p id="tagline" class="lead"></p>
+        <p id="where" class="where"></p>
+        <div class="row">
+          <a class="btn solid" href="#client">See the work</a>
+          <a class="btn" href="#contact">Hire me</a>
         </div>
       </div>
-      <div class="uplink frame" id="uplink-box">
-        <canvas id="uplink"></canvas>
-        <div class="uplink-hud"><span id="uplink-label">UPLINK // LIVE</span><span id="fps">FPS 60</span></div>
-        <div class="mg-overlay" id="mg-overlay">
-          <p class="mg-kicker">MINI-GAME // 20 SECONDS</p>
-          <h3>FIX THE FRAME DROPS</h3>
-          <p class="mg-help">Frame spikes scroll in from the right. Click or tap each one before it reaches the left edge to keep the game at 60 FPS.</p>
-          <div id="mg-result" class="mg-result"></div>
-          <button class="btn btn-solid" id="mg-play">▶ PLAY</button>
-          <p class="mg-best" id="mg-best"></p>
+
+      <div class="sim" aria-labelledby="sim-h">
+        <h2 id="sim-h">Try it: claim a reward</h2>
+        <ol class="plates" id="plates"></ol>
+        <div class="controls">
+          <button class="btn solid" id="tap" type="button">▶ Tap “Claim”</button>
+          <label><input type="checkbox" id="cheat"> Cheat the score</label>
+          <label><input type="checkbox" id="lossy"> Bad network</label>
         </div>
+        <div class="readout">
+          <span>Wallet <b id="wallet">100</b></span>
+          <span id="verdict" role="status">Waiting for a tap</span>
+        </div>
+        <ol class="log" id="log" aria-live="polite"></ol>
+        <p class="note">A small simulation in your browser, showing how I design server-authoritative features. No real server is called.</p>
       </div>
     </section>
 
-    <div class="stats" id="stats"></div>
-    <section class="directions" id="directions"></section>
+    <ul class="stats" id="stats"></ul>
+    <div id="layers"></div>
 
-    <section id="projects">
-      <h2 class="sec-title"><i>02 // PROJECTS</i>PROJECTS</h2>
-      <div class="filters">
-        <div><p class="filter-label">PROJECT DIRECTIONS</p><div id="f-dir" class="chips"></div></div>
-        <div><p class="filter-label">SOURCE</p><div id="f-src" class="chips"></div></div>
-        <div><p class="filter-label">PROJECT TECHNOLOGIES</p><div id="f-tech" class="chips"></div></div>
-      </div>
-      <div id="project-grid" class="grid frame"></div>
+    <section id="index" class="block">
+      <h2>Every project, one list</h2>
+      <p class="sub">For a quick scan. Filter by layer.</p>
+      <div class="chips" id="filters"></div>
+      <div class="table" id="table"></div>
     </section>
 
-    <section id="experience">
-      <h2 class="sec-title"><i>03 // EXPERIENCE LOG</i>EXPERIENCE</h2>
-      <p class="sub">PAST · CURRENT · NEXT</p>
-      <div id="timeline" class="timeline"></div>
-      <h3 class="talks-title">SPEAKING &amp; TEACHING</h3>
-      <div id="talks" class="talks"></div>
-    </section>
-
-    <section id="stack">
-      <h2 class="sec-title"><i>04 // TECH STACK</i>CHARACTER SHEET</h2>
-      <p class="sub">CLICK A SKILL TO INSPECT IT</p>
-      <div id="charsheet" class="charsheet frame"></div>
-      <div id="stack-grid" class="stack"></div>
-    </section>
-
-    <section id="education">
-      <h2 class="sec-title"><i>05 // EDUCATION</i>EDUCATION AND COURSES</h2>
-      <p class="sub">SYSTEMS TRAINING · COURSES · CERTIFICATIONS</p>
-      <div id="edu" class="edu"></div>
-    </section>
-
-    <section id="arcade">
-      <h2 class="sec-title"><i>06 // ARCADE</i>INSERT COIN</h2>
-      <p class="sub">MY ITCH.IO GAMES · PLAYABLE RIGHT HERE</p>
-      <div class="cabinet frame">
-        <div class="cab-list" id="cab-list"></div>
-        <div class="cab-screen" id="cab-screen"></div>
+    <section id="career" class="block">
+      <h2>Commit history</h2>
+      <p class="sub">Newest first.</p>
+      <ol class="gitlog" id="gitlog"></ol>
+      <div class="two">
+        <div><h3>Speaking &amp; teaching</h3><div id="talks"></div></div>
+        <div><h3>Education</h3><div id="edu"></div><h3>Languages</h3><p id="langs"></p></div>
       </div>
     </section>
 
-    <section id="contact" class="contact frame">
-      <h2 class="sec-title"><i>07 // CONTACT CHANNEL</i>LET'S BUILD SOMETHING.</h2>
-      <div class="contact-body">
-        <figure class="contact-photo" id="contact-photo" hidden><img alt="" /><figcaption>PROFILE_IMAGE // 001</figcaption></figure>
-        <div class="contact-rows" id="contact-rows"></div>
+    <section id="contact" class="block contact">
+      <h2>Need someone who can own the whole feature?</h2>
+      <p class="sub">Client, server and the contract between them.</p>
+      <dl id="links"></dl>
+      <div class="row">
+        <a class="btn solid cv" download>Download résumé ↓</a>
+        <button class="btn" type="button" id="copy">Copy email</button>
       </div>
-      <a class="btn btn-solid cv-link" download>DOWNLOAD CV ↓</a>
     </section>
   </main>
 
-  <section class="blessings" id="blessings" hidden aria-label="Blessings">
-    <p class="bless-label">WITH THE BLESSINGS OF</p>
-    <div class="bless-row" id="bless-row"></div>
-  </section>
-
-  <!-- game layer -->
-  <button class="quest-btn" id="quest-btn"><span>◆ QUESTS</span> <b id="quest-count">0/4</b> <span class="muted">·</span> <b id="ach-count">0/15</b> 🏆</button>
-  <aside class="quest-panel" id="quest-panel" hidden>
-    <div class="qp-head"><span>QUEST LOG</span><button id="qp-close" aria-label="Close">✕</button></div>
-    <p class="qp-label">MAIN QUEST · RECRUIT ABHINANDAN</p>
-    <ul id="quest-list" class="quest-list"></ul>
-    <p class="qp-label">ACHIEVEMENTS</p>
-    <div id="ach-grid" class="ach-grid"></div>
-    <p class="qp-foot"><span>Tip: press <kbd>~</kbd> for the console.</span><button id="qp-reset">RESET PROGRESS</button></p>
-  </aside>
-  <div class="toasts" id="toasts" aria-live="polite"></div>
-  <div class="console" id="console" hidden>
-    <div class="con-head"><span>ABHI-OS TERMINAL v1.0</span><button id="con-close" aria-label="Close">✕</button></div>
-    <div class="con-out" id="con-out"></div>
-    <form class="con-in" id="con-form"><span>guest@portfolio:~$</span><input id="con-input" autocomplete="off" spellcheck="false" autocapitalize="off" aria-label="Console command" /></form>
-  </div>
-
-  <footer class="foot"><span id="foot"></span><span>END OF TRANSMISSION</span></footer>
+  <aside class="bless" id="bless" aria-label="With the blessings of"></aside>
+  <footer id="foot"></footer>
 
   <script src="content.js"></script>
-  <script src="icons.js"></script>
-  <script src="script.js"></script>
-  <script src="game.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>

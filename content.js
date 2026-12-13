@@ -7,8 +7,8 @@ const ITCH = "https://xstonecold.itch.io/";
 
 window.CONTENT = {
   name: "Abhinandan Dharmadhikari",
-  role: "Senior Full-Stack Game Developer",
-  tagline: "I build the whole game: the Unity client, the network in between, the Node.js server behind it and the tools that keep it fast. 10+ years in C#, 9+ mobile games shipped.",
+  role: "Senior Full-Stack and Unity Developer",
+  tagline: "I build across the whole stack: the Unity client, real-time networking, Node.js and TypeScript backends with payments, native Android apps and the tools that keep it all fast. 10+ years in C#, 9+ mobile games shipped.",
   location: "Sangli, India · Open to relocation worldwide or remote · Available immediately",
   stats: [
     { n: "10+", l: "YEARS IN UNITY & C#" },
@@ -211,11 +211,11 @@ window.CONTENT = {
     { from: "02.2022", to: "10.2025", company: "Mobile Premier League", link: "https://www.mpl.live/", icon: "users", role: "Senior Development Engineer III", place: "Bangalore, India",
       points: ["100K+ matches/day under 150 ms", "Node.js APIs alongside the Unity client", "Server-authoritative poker", "Unity SDK for native Android/iOS"] },
     { from: "12.2025", to: "07.2026", company: "Agapi", icon: "cherry", role: "Senior Game Developer", place: "Dubai, UAE",
-      points: ["Slot game from concept to release", "Cocos Creator + TypeScript"] },
+      points: ["Slot game from concept to release", "Cocos Creator + TypeScript", "Client-server API contracts with backend"] },
     { from: "04.2026", to: "PRESENT", company: "PlugsPoint", role: "Co-founder & Full-Stack Developer", place: "India",
-      points: ["TypeScript backend with 39 REST APIs", "Kotlin Android app for drivers and hosts"] },
+      points: ["TypeScript backend with 39 REST APIs", "Razorpay wallet with HMAC-verified webhooks", "Kotlin Android app for drivers and hosts"] },
     { from: "08.2026", to: "PRESENT", company: "Independent", icon: "rocket", role: "Agentic-first games & Unity tools", place: "Remote",
-      points: ["6 games on itch.io", "Frame Guru: Unity performance tool, on sale on itch.io and Gumroad"] },
+      points: ["2 games on Google Play, 6 on itch.io", "Open-source UPM packages: LiveOpsKit, AddrKit", "Frame Guru: Unity performance tool, on sale on itch.io and Gumroad"] },
   ],
 
   // The five layers of the page, top of the stack first

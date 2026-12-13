@@ -150,6 +150,12 @@ window.CONTENT = {
       links: [{ label: "GITHUB", href: GH + "AddrKit" }],
     },
     {
+      title: "Code Architect", layer: "tools", img: "assets/cover-codearchitect.jpg", icon: "plug", dir: "tools", source: "github",
+      text: "A Unity editor tool that maps a project's C# architecture with Roslyn: dependency and call graphs, Unity-aware analysis, and insights that say what to fix and why. Runs in the editor or in CI.",
+      tags: ["Unity", "C#", "Roslyn", "Editor tools", "CI"],
+      links: [{ label: "GITHUB", href: GH + "unity-code-architect" }],
+    },
+    {
       title: "Serialized Field Guard", layer: "tools", img: "assets/cover-sfg.jpg", icon: "shield", dir: "tools", source: "private",
       text: "Detects renamed serialized fields, counts the assets they would break, adds FormerlySerializedAs automatically and ships a git pre-commit hook.",
       tags: ["Unity", "C#", "Editor tools", "Git"],

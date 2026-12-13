@@ -150,10 +150,10 @@ window.CONTENT = {
       links: [{ label: "GITHUB", href: GH + "AddrKit" }],
     },
     {
-      title: "Script Monk", layer: "tools", img: "assets/cover-scriptmonk.jpg", icon: "plug", dir: "tools", source: "github",
+      title: "Script Monk", layer: "tools", img: "assets/cover-scriptmonk-banner.jpg", icon: "plug", dir: "tools", source: "private",
       text: "A Unity editor tool that maps a project's C# architecture with Roslyn: dependency and call graphs, a Game Flow view that explains startup, per-frame work, events and design patterns, and insights that say what to fix and why. Runs in the editor or in CI.",
       tags: ["Unity", "C#", "Roslyn", "Editor tools", "CI"],
-      links: [{ label: "GITHUB", href: GH + "script-monk" }],
+      links: [],
     },
     {
       title: "Serialized Field Guard", layer: "tools", img: "assets/cover-sfg.jpg", icon: "shield", dir: "tools", source: "private",

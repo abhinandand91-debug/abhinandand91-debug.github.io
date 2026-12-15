@@ -84,6 +84,12 @@
       { name: "AddrKit", text: "A toolkit on top of Unity Addressables: one-line loading, automatic release, generated keys, analyzer and debug tools." },
       { name: "LiveOpsKit", text: "Editor tools that stop LiveOps and release mistakes: release checker, live-event config validator, time travel clock." },
       { name: "unity-perf-monitor", text: "In-game overlay that names the bottleneck and fails CI when a build gets slower." },
+      { name: "Balls99", text: "Neon Drop: a synthwave rhythm brick-breaker for Android and WebGL, with generated sprites." },
+      { name: "slot-3x5-unity-showcase", text: "Classic 5-reel 20-payline slot machine in Unity 6: SOLID C#, code-generated art and sound, tests." },
+      { name: "slot-3x3-unity-showcase", text: "Classic 3-reel 20-payline slot machine in Unity 6: SOLID C#, code-generated art and sound, tests." },
+      { name: "ToneBlaster", text: "Voice-controlled artillery prototype: hum a note to aim, with pitch detection mapped to ground zones." },
+      { name: "TheLastLight", text: "The Last Light: Colony Memory, a vertical slice built in Unity." },
+      { name: "1947Game", text: "A 2D vertical space shooter built with Unity." },
     ],
 
     games: [
@@ -210,7 +216,7 @@
         tech: ["Unity", "C#", "Audio sync", "Android", "WebGL"],
         summary: "A synthwave rhythm brick-breaker: release on the beat for double damage and push the groove up to x4.",
         contribution: ["Beat-synced shooting, an endless mode and a daily board that is the same for everyone."],
-        links: [["Play on itch.io", ITCH + "neon-drop"]],
+        links: [["Play on itch.io", ITCH + "neon-drop"], ["Source", GH + "Balls99"]],
       },
       {
         id: "onet", group: "indie", title: "Onet Connect", genre: "Tile puzzle",
@@ -257,7 +263,7 @@
         img: "cover-slots.jpg", tech: ["Unity", "C#", "Cocos Creator", "TypeScript", "Tests"],
         summary: "Classic 20-payline slot machines with clean, SOLID C#, code-generated placeholder art and sound, and tests.",
         contribution: ["Built in Unity 6, then ported to Cocos Creator 3.8 in TypeScript."],
-        links: [],
+        links: [["Source: 3×5", GH + "slot-3x5-unity-showcase"], ["Source: 3×3", GH + "slot-3x3-unity-showcase"]],
       },
       {
         id: "1947", group: "indie", title: "1947", genre: "2D vertical space shooter",
@@ -265,7 +271,7 @@
         img: "cover-1947.jpg", tech: ["Unity", "C#", "2D"],
         summary: "A 2D vertical space shooter built with Unity.",
         contribution: [],
-        links: [],
+        links: [["Source", GH + "1947Game"]],
       },
 
       // ── Experimental prototypes ──
@@ -296,7 +302,7 @@
         img: "cover-toneblaster.jpg", imgPos: "center bottom", tech: ["Unity", "C#", "Audio", "Pitch detection"],
         summary: "Players hum musical notes to aim and fire.",
         contribution: ["Each note maps to a ground zone, and damage depends on landing precision."],
-        links: [],
+        links: [["Source", GH + "ToneBlaster"]],
       },
       {
         id: "last-light", group: "proto", title: "The Last Light", genre: "Vertical slice",
@@ -304,7 +310,7 @@
         img: "cover-lastlight.jpg", imgPos: "center top", tech: ["Unity", "C#"],
         summary: "Colony Memory: a vertical slice built in Unity.", // TODO: one more sentence on the genre and what was built
         contribution: [],
-        links: [],
+        links: [["Source", GH + "TheLastLight"]],
       },
     ],
   };

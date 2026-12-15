@@ -171,6 +171,14 @@ window.CONTENT = {
       text: "Detects renamed serialized fields, counts the assets they would break, adds FormerlySerializedAs automatically and ships a git pre-commit hook.",
       tags: ["Unity", "C#", "Editor tools", "Git"],
     },
+    {
+      title: "BazaarKit", layer: "tools", img: "assets/cover-bazaarkit.jpg", icon: "box", dir: "tools", source: "private",
+      text: "An AI 3D asset pipeline: 23 low-poly Indian bazaar assets and 2 street scenes built entirely in code with three.js, with no model or image files. A Claude Code skill writes each asset, checks it by machine (triangle budget, ground contact, floating parts, 12 seed variations), renders a review sheet, looks at it, fixes it and exports glTF.",
+      tags: ["three.js", "JavaScript", "glTF", "Procedural art", "AI agents"],
+      links: [
+        { label: "LIVE DEMO", href: "https://abhinandand91-debug.github.io/bazaarkit/" },
+      ],
+    },
 
     // ── More games and prototypes ──
     {

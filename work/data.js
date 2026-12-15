@@ -90,6 +90,9 @@
       { name: "ToneBlaster", text: "Voice-controlled artillery prototype: hum a note to aim, with pitch detection mapped to ground zones." },
       { name: "TheLastLight", text: "The Last Light: Colony Memory, a vertical slice built in Unity." },
       { name: "1947Game", text: "A 2D vertical space shooter built with Unity." },
+      { name: "bubble-pip-unity-showcase", text: "Bubble Pip: a bubble shooter with 60 levels, code-drawn sprites and effects, synthesised sound and tests." },
+      { name: "maut-ka-kuva-unity-showcase", text: "Maut Ka Kuva: car combat with a plain C# simulation ready for netcode and 669 tests. Licensed car models not included." },
+      { name: "slot-3x5-cocos-showcase", text: "The 5-reel slot ported to Cocos Creator 3.8 in TypeScript, with tests and CI. Licensed art not included." },
     ],
 
     games: [
@@ -207,7 +210,7 @@
         tech: ["Unity", "C#", "Puzzle", "WebGL"],
         summary: "Aim, bounce and pop: help Pip the red-panda wizard clear 60 levels of bubbles across four worlds.",
         contribution: ["Aiming with bounces, combos, obstacles, a world map and 60 levels."],
-        links: [["Play on itch.io", ITCH + "bubble-pip"]],
+        links: [["Play on itch.io", ITCH + "bubble-pip"], ["Source", GH + "bubble-pip-unity-showcase"]],
       },
       {
         id: "neon-drop", group: "indie", title: "Neon Drop", genre: "Rhythm brick-breaker",
@@ -263,7 +266,7 @@
         img: "cover-slots.jpg", tech: ["Unity", "C#", "Cocos Creator", "TypeScript", "Tests"],
         summary: "Classic 20-payline slot machines with clean, SOLID C#, code-generated placeholder art and sound, and tests.",
         contribution: ["Built in Unity 6, then ported to Cocos Creator 3.8 in TypeScript."],
-        links: [["Source: 3×5", GH + "slot-3x5-unity-showcase"], ["Source: 3×3", GH + "slot-3x3-unity-showcase"]],
+        links: [["Source: 3×5", GH + "slot-3x5-unity-showcase"], ["Source: 3×3", GH + "slot-3x3-unity-showcase"], ["Source: Cocos", GH + "slot-3x5-cocos-showcase"]],
       },
       {
         id: "1947", group: "indie", title: "1947", genre: "2D vertical space shooter",
@@ -294,7 +297,7 @@
         img: "cover-maut.jpg", tech: ["Unity", "C#", "Vehicle physics"],
         summary: "Vehicle combat in a well of death.",
         contribution: ["Engine-force driving, tyre friction, drifting and weight transfer on a simulation clock ready for netcode. The same physics powers a football mode."],
-        links: [],
+        links: [["Source", GH + "maut-ka-kuva-unity-showcase"]],
       },
       {
         id: "toneblaster", group: "proto", title: "ToneBlaster", genre: "Voice-controlled artillery",

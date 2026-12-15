@@ -1,0 +1,38 @@
+{
+  "title": "Night market",
+  "time": "night",
+  "length": 36,
+  "north": [
+    { "asset": "sweet-shop", "seed": 3 },
+    { "asset": "chai-stall", "seed": 2 },
+    { "gap": 0.4 },
+    { "asset": "kirana-shop", "seed": 1 },
+    { "asset": "tailor-shop", "seed": 2 },
+    { "asset": "flower-stall", "seed": 1 },
+    { "gap": 0.4 },
+    { "asset": "barber-shop", "seed": 3 },
+    { "asset": "kirana-shop", "seed": 7 },
+    { "asset": "sweet-shop", "seed": 1 }
+  ],
+  "props": [
+    { "asset": "pani-puri-cart", "lane": "north-lane", "x": -12, "turn": 0, "dz": -0.5 },
+    { "asset": "veg-cart", "lane": "north-lane", "x": -2, "turn": 0, "dz": -0.4 },
+    { "asset": "pani-puri-cart", "lane": "north-lane", "x": 10, "turn": 0, "dz": -0.5, "seed": 2 },
+    { "asset": "cycle-rickshaw", "lane": "north-lane", "x": 4, "moving": true, "seed": 2 },
+    { "asset": "auto-rickshaw", "lane": "south-lane", "x": -8, "moving": true, "seed": 1 },
+    { "asset": "scooter", "lane": "south-pavement", "x": -1.5, "turn": 90, "seed": 4 },
+    { "asset": "auto-rickshaw", "lane": "south-lane", "x": 9, "moving": true, "seed": 3 },
+    { "asset": "cow", "lane": "north-lane", "x": 14.5, "turn": -70, "seed": 4, "dz": 0.6 },
+    { "asset": "street-lamp", "lane": "south-pavement", "x": -15 },
+    { "asset": "street-lamp", "lane": "south-pavement", "x": -5 },
+    { "asset": "street-lamp", "lane": "south-pavement", "x": 5 },
+    { "asset": "street-lamp", "lane": "south-pavement", "x": 15 },
+    { "asset": "bicycle", "lane": "south-pavement", "x": -10, "turn": 90 },
+    { "asset": "stray-dog", "lane": "south-pavement", "x": 1.5, "turn": 70 },
+    { "asset": "scooter", "lane": "south-pavement", "x": 10, "turn": 90, "seed": 2 },
+    { "asset": "electric-pole", "lane": "behind", "x": -12, "seed": 8 },
+    { "asset": "electric-pole", "lane": "behind", "x": -4, "seed": 16 },
+    { "asset": "electric-pole", "lane": "behind", "x": 4, "seed": 24 },
+    { "asset": "electric-pole", "lane": "behind", "x": 12, "seed": 32 }
+  ]
+}

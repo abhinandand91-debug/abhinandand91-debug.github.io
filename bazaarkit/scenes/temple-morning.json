@@ -1,0 +1,24 @@
+{
+  "title": "Temple lane, morning",
+  "time": "day",
+  "length": 28,
+  "north": [
+    { "asset": "house", "seed": 2 },
+    { "asset": "peepal-tree", "seed": 3 },
+    { "gap": 0.5 },
+    { "asset": "temple", "seed": 1 },
+    { "asset": "flower-stall", "seed": 2 },
+    { "gap": 1.5 },
+    { "asset": "house", "seed": 4 }
+  ],
+  "props": [
+    { "asset": "cow", "lane": "north-lane", "x": -4.5, "turn": 60, "seed": 1, "dz": -0.1 },
+    { "asset": "bicycle", "lane": "north-pavement", "x": 10, "turn": 90 },
+    { "asset": "hand-pump", "lane": "south-pavement", "x": -8 },
+    { "asset": "stray-dog", "lane": "south-pavement", "x": 3, "turn": 110, "seed": 2 },
+    { "asset": "post-box", "lane": "south-pavement", "x": 9 },
+    { "asset": "street-lamp", "lane": "south-pavement", "x": -12 },
+    { "asset": "street-lamp", "lane": "south-pavement", "x": 12 },
+    { "asset": "cycle-rickshaw", "lane": "south-lane", "x": 7, "seed": 1 }
+  ]
+}

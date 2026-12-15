@@ -197,19 +197,14 @@ window.CONTENT = {
       tags: ["Unity", "C#", "Slots", "Figma AI"],
     },
     {
-      title: "Slot Machines (3×5 and 3×3)", layer: "client", img: "assets/cover-slots.jpg", icon: "cherry", dir: "games", source: "github",
+      title: "Slot Machines (3×5 and 3×3)", layer: "client", img: "assets/cover-slots.jpg", icon: "cherry", dir: "games", source: "private",
       text: "Classic 20-payline slot machines in Unity 6 with clean, SOLID C#, code-generated placeholder art and sound, and tests. Also ported to Cocos Creator 3.8 in TypeScript.",
       tags: ["Unity", "C#", "Cocos Creator", "TypeScript", "Tests"],
-      links: [
-        { label: "3×5 SOURCE", href: GH + "slot-3x5-unity-showcase" },
-        { label: "3×3 SOURCE", href: GH + "slot-3x3-unity-showcase" },
-      ],
     },
     {
-      title: "1947", layer: "client", img: "assets/cover-1947.jpg", icon: "rocket", dir: "games", source: "github",
+      title: "1947", layer: "client", img: "assets/cover-1947.jpg", icon: "rocket", dir: "games", source: "private",
       text: "A 2D vertical space shooter built with Unity.",
       tags: ["Unity", "C#", "2D"],
-      links: [{ label: "GITHUB", href: GH + "1947Game" }],
     },
     {
       title: "ToneBlaster", layer: "client", img: "assets/cover-toneblaster.jpg", imgPos: "center bottom", icon: "music", dir: "prototypes", source: "private",
@@ -224,10 +219,9 @@ window.CONTENT = {
 
     // ── PlugsPoint (EV charging startup, co-founder) ──
     {
-      title: "PlugsPoint backend", layer: "server", dir: "work", source: "github",
+      title: "PlugsPoint backend", layer: "server", dir: "work", source: "private",
       text: "Peer-to-peer EV charging marketplace, co-founded. 39 REST APIs in TypeScript (Node.js, Express, Prisma, PostgreSQL) on Railway: role-based JWT auth, bookings, queues, wallet and admin. Razorpay top-ups verified by HMAC and webhooks so a payment is never credited twice; live charging sessions over WebSockets.",
       tags: ["Node.js", "TypeScript", "PostgreSQL", "Prisma", "WebSockets"],
-      links: [{ label: "SOURCE", href: GH + "plugspoint-backend" }],
     },
     {
       title: "Game APIs at MPL and 99 Games", layer: "server", dir: "work", source: "work",
@@ -235,10 +229,9 @@ window.CONTENT = {
       tags: ["Node.js", "REST APIs", "Unity", "LiveOps"],
     },
     {
-      title: "ChargeMate Android app", layer: "platform", dir: "prototypes", source: "github",
+      title: "ChargeMate Android app", layer: "platform", dir: "prototypes", source: "private",
       text: "The PlugsPoint app for drivers and hosts: Kotlin and Jetpack Compose with Retrofit, Room and Google Maps.",
       tags: ["Kotlin", "Android", "Jetpack Compose"],
-      links: [{ label: "SOURCE", href: GH + "ChargeMate_MVP" }],
     },
   ],
 

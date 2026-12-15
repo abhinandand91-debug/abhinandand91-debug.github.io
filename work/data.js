@@ -185,19 +185,19 @@
       },
       {
         id: "slots", group: "indie", title: "Slot Machines (3×5 and 3×3)", genre: "Classic slots",
-        studio: "Independent", platform: "Unity 6 and Cocos Creator 3.8", status: "Source public",
+        studio: "Independent", platform: "Unity 6 and Cocos Creator 3.8", status: "Own project",
         img: "cover-slots.jpg", tech: ["Unity", "C#", "Cocos Creator", "TypeScript", "Tests"],
         summary: "Classic 20-payline slot machines with clean, SOLID C#, code-generated placeholder art and sound, and tests.",
         contribution: ["Built in Unity 6, then ported to Cocos Creator 3.8 in TypeScript."],
-        links: [["3×5 source", GH + "slot-3x5-unity-showcase"], ["3×3 source", GH + "slot-3x3-unity-showcase"]],
+        links: [],
       },
       {
         id: "1947", group: "indie", title: "1947", genre: "2D vertical space shooter",
-        studio: "Independent", platform: "Unity", status: "Source public",
+        studio: "Independent", platform: "Unity", status: "Own project",
         img: "cover-1947.jpg", tech: ["Unity", "C#", "2D"],
         summary: "A 2D vertical space shooter built with Unity.",
         contribution: [],
-        links: [["GitHub", GH + "1947Game"]],
+        links: [],
       },
 
       // ── Experimental prototypes ──

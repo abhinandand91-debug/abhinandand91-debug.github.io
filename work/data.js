@@ -92,6 +92,7 @@
       { name: "1947Game", text: "A 2D vertical space shooter built with Unity." },
       { name: "bubble-pip-unity-showcase", text: "Bubble Pip: a bubble shooter with 60 levels, code-drawn sprites and effects, synthesised sound and tests." },
       { name: "maut-ka-kuva-unity-showcase", text: "Maut Ka Kuva: car combat with a plain C# simulation ready for netcode and 669 tests. Licensed car models not included." },
+      { name: "ultimate-bingo-unity-showcase", text: "Ultimate Bingo: timed bingo with a pure C# core, layered architecture and 263 tests. Licensed packs not included." },
       { name: "slot-3x5-cocos-showcase", text: "The 5-reel slot ported to Cocos Creator 3.8 in TypeScript, with tests and CI. Licensed art not included." },
     ],
 
@@ -249,7 +250,7 @@
         tech: ["Unity", "C#", "Google Play Billing", "Android"],
         summary: "Fast, timed 75-ball bingo: mark called numbers, complete patterns and chase the high score.",
         contribution: ["Layered, local-first architecture, with Google Play Billing in-app purchases."],
-        links: [["Play on itch.io", ITCH + "ultimate-bingo"]], // TODO: add the Google Play link once the listing is public
+        links: [["Play on itch.io", ITCH + "ultimate-bingo"], ["Source", GH + "ultimate-bingo-unity-showcase"]], // TODO: add the Google Play link once the listing is public
       },
       {
         id: "royal-vault", group: "indie", title: "Royal Vault", genre: "Premium slot game",

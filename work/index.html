@@ -3,309 +3,480 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Work samples · Abhinandan Dharmadhikari</title>
-  <meta name="description" content="Games I have built, and three tools with the problem each solves, how I know it works, and how AI was used." />
-  <meta name="robots" content="noindex" />
-  <meta property="og:title" content="Work samples · Abhinandan Dharmadhikari" />
-  <meta property="og:description" content="Games, plus BazaarKit, Frame Guru and Script Monk: problem, solution, proof and how AI was used." />
-  <meta property="og:image" content="https://abhinandand91-debug.github.io/assets/cover-bazaarkit.jpg" />
+  <title>Abhinandan Dharmadhikari · Senior Game Engineer (Unity, Multiplayer, C#)</title>
+  <meta name="description" content="Senior Game Engineer with 10+ years in Unity and C#: shipped multiplayer games at MPL and 99 Games, gameplay systems, performance work and Unity developer tools (Frame Guru, Script Monk)." />
+  <link rel="canonical" href="https://abhinandand91-debug.github.io/work/" />
+  <meta name="theme-color" content="#0a0c10" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://abhinandand91-debug.github.io/work/" />
+  <meta property="og:title" content="Abhinandan Dharmadhikari · Senior Game Engineer" />
+  <meta property="og:description" content="Unity, multiplayer architecture, C# and developer tools: shipped games, case studies and tools with evidence." />
+  <meta property="og:image" content="https://abhinandand91-debug.github.io/assets/cover-royalvault.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="stylesheet" href="work.css" />
 </head>
 <body>
-  <header class="top">
-    <div class="top-in">
-      <a class="mark" href="../" aria-label="Portfolio home">AD</a>
-      <nav class="top-nav" aria-label="Sections">
-        <a href="#overview">Overview</a>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-head">
+    <div class="wrap head-in">
+      <a class="brand" href="#home" aria-label="Abhinandan Dharmadhikari, back to top"><span class="brand-mark">AD</span><span>Abhinandan Dharmadhikari</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Sections">
+        <a href="#home">Home</a>
         <a href="#games">Games</a>
-        <a href="#bazaarkit">BazaarKit</a>
-        <a href="#frameguru">Frame Guru</a>
-        <a href="#scriptmonk">Script Monk</a>
+        <a href="#tools">Developer tools</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main class="wrap">
+  <main id="main">
 
-    <!-- Overview -->
-    <section class="card intro" id="overview">
-      <div class="eyebrow">Work samples</div>
-      <h1>Abhinandan Dharmadhikari</h1>
-      <p class="lead">Senior Unity &amp; full-stack game developer. Below: <b>the games I have built</b>, then <b>three tools</b>, each answering the same questions: what problem does it solve, what did I build, how do I know it works, and how was AI used?</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="../">Full portfolio</a>
-        <a class="btn btn-outline" href="../assets/showreel.mp4">Showreel (4 min)</a>
-        <a class="btn btn-outline" href="https://www.linkedin.com/in/abhinandand91">LinkedIn</a>
-      </div>
+    <!-- ── Hero ── -->
+    <section class="hero" id="home" data-section>
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">Abhinandan Dharmadhikari · India · open to relocation or remote</p>
+            <h1>Senior Game Engineer</h1>
+            <p class="focus">Unity<span>|</span>Multiplayer architecture<span>|</span>C#<span>|</span>AI-assisted development</p>
+            <p class="intro">I build scalable gameplay systems, multiplayer experiences, reusable Unity frameworks and developer productivity tools.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#games">View my work</a>
+              <a class="btn" href="#tools">Explore developer tools</a>
+              <a class="btn" href="#contact">Contact me</a>
+            </div>
+            <ul class="highlights">
+              <li>10+ years of game development</li>
+              <li>Unity and C# specialist</li>
+              <li>Multiplayer game architecture</li>
+              <li>Gameplay systems and optimisation</li>
+              <li>Reusable developer tools</li>
+              <li>AI-assisted engineering workflows</li>
+            </ul>
+          </div>
+          <div class="mosaic" aria-label="Selected games">
+            <figure><img src="../assets/teen-patti-royale.jpg" alt="Teen Patti Poker Royale title screen" width="900" height="714"><figcaption>Teen Patti Poker Royale · independent</figcaption></figure>
+            <figure><img src="../assets/cover-royalvault.jpg" alt="Royal Vault slot game" width="1280" height="720"><figcaption>Royal Vault · independent</figcaption></figure>
+            <figure><img src="../assets/star-chef.jpg" alt="Star Chef by 99 Games" width="616" height="353"><figcaption>Star Chef · 99 Games</figcaption></figure>
+          </div>
+        </div>
 
-      <table class="overview">
-        <thead><tr><th>Project</th><th>Problem it solves</th><th>What I built</th><th>Status</th></tr></thead>
-        <tbody>
-          <tr>
-            <td><a href="#bazaarkit">BazaarKit</a></td>
-            <td>Prototypes need many consistent 3D props; AI tools give unchecked, inconsistent results.</td>
-            <td>An AI pipeline that writes 3D assets as code, checks them by machine and by eye, fixes them and exports glTF.</td>
-            <td><span class="status demo">Live demo</span></td>
-          </tr>
-          <tr>
-            <td><a href="#frameguru">Frame Guru</a></td>
-            <td>Games drop frames on real phones, and finding out why takes guesswork and rebuilds.</td>
-            <td>A Unity tool that explains each FPS drop on a real Android phone, tunes settings live and measures each fix.</td>
-            <td><span class="status live">On the Asset Store</span></td>
-          </tr>
-          <tr>
-            <td><a href="#scriptmonk">Script Monk</a></td>
-            <td>Joining a large Unity codebase means weeks of reading before you know how it fits together.</td>
-            <td>A Unity Editor tool that maps a project's C#: game flow, class and call graphs, patterns and risks.</td>
-            <td><span class="status demo">Working tool</span></td>
-          </tr>
-        </tbody>
-      </table>
-
-      <h3 style="margin-top:20px;font-size:16px">Review in 10 minutes</h3>
-      <ol class="steps">
-        <li><a href="#games">Play a game</a> in the browser, or skim the games I have shipped.</li>
-        <li><a href="#bazaarkit">Try BazaarKit</a> in the page: pick an asset, move the Variation slider.</li>
-        <li><a href="#frameguru">Watch the Frame Guru video</a> (2 min) or open its Asset Store page.</li>
-        <li>Skim <a href="#scriptmonk">Script Monk</a>, and ask me for a live demo of anything private.</li>
-      </ol>
-
-      <h3 style="margin-top:20px;font-size:16px">How I work with AI</h3>
-      <div class="loop"><span>I write the spec</span><i>→</i><span>AI agents build (mainly Claude Code)</span><i>→</i><span>Machines check</span><i>→</i><span>I review and decide what ships</span></div>
-      <p class="muted" style="margin-top:10px">Every number on this page comes from my own test runs. Anything not yet tested is marked as such.</p>
-    </section>
-
-    <!-- Games -->
-    <section class="card case" id="games">
-      <div class="eyebrow">Games</div>
-      <h2>Games I have built</h2>
-      <p class="oneliner">Shipped at studios, published on my own, and prototypes. Unity unless noted.</p>
-
-      <h3>Play now in the browser</h3>
-      <div class="games">
-          <article class="game">
-            <img src="../assets/teen-patti-royale.jpg" alt="" loading="lazy">
-            <div><b>Teen Patti Poker Royale</b><span class="gtag">Card game</span><p>The classic Indian three-card game at a luxury private table, against four sharp bots.</p><div class="glinks"><a href="https://xstonecold.itch.io/teen-patti-royale" target="_blank">Play on itch.io</a></div></div>
-          </article>
-          <article class="game">
-            <img src="../assets/bubble-pip.jpg" alt="" loading="lazy">
-            <div><b>Bubble Pip</b><span class="gtag">Bubble shooter</span><p>Aim, bounce and pop: help Pip the red-panda wizard clear 60 levels across four worlds.</p><div class="glinks"><a href="https://xstonecold.itch.io/bubble-pip" target="_blank">Play on itch.io</a></div></div>
-          </article>
-          <article class="game">
-            <img src="../assets/neon-drop.jpg" alt="" loading="lazy">
-            <div><b>Neon Drop</b><span class="gtag">Rhythm brick-breaker</span><p>A synthwave rhythm brick-breaker: release on the beat for double damage. Endless mode and a daily board.</p><div class="glinks"><a href="https://xstonecold.itch.io/neon-drop" target="_blank">Play on itch.io</a></div></div>
-          </article>
-          <article class="game">
-            <img src="../assets/onet-connect.jpg" alt="" loading="lazy">
-            <div><b>Onet Connect</b><span class="gtag">Tile puzzle</span><p>Match animal pairs with paths of up to three lines. 60 solver-checked levels and a gravity twist; pure C# rules with tests.</p><div class="glinks"><a href="https://xstonecold.itch.io/onet-connect" target="_blank">Play on itch.io</a><a href="https://github.com/abhinandand91-debug/onet-connect-unity-showcase" target="_blank">Source</a></div></div>
-          </article>
-          <article class="game">
-            <img src="../assets/mega-merge-2048.jpg" alt="" loading="lazy">
-            <div><b>Mega Merge 2048</b><span class="gtag">Merge puzzle</span><p>Shoot numbered blocks, chain merges and build huge combos up to 2048 and beyond.</p><div class="glinks"><a href="https://xstonecold.itch.io/mega-merge-2048" target="_blank">Play on itch.io</a></div></div>
-          </article>
-          <article class="game">
-            <img src="../assets/ultimate-bingo.jpg" alt="" loading="lazy">
-            <div><b>Ultimate Bingo</b><span class="gtag">Timed bingo</span><p>Fast, timed 75-ball bingo: mark called numbers, complete patterns, chase the high score.</p><div class="glinks"><a href="https://xstonecold.itch.io/ultimate-bingo" target="_blank">Play on itch.io</a></div></div>
-          </article>
-      </div>
-
-      <h3>Shipped at studios</h3>
-      <div class="games">
-          <article class="game">
-            <img src="../assets/cover-mpl.jpg" alt="" loading="lazy">
-            <div><b>MPL Winpatti</b><span class="gtag">Real-money multiplayer</span><p>Mobile Premier League: a server-authoritative game model players can't tamper with, sync that holds on slow networks, and 28 → 52 FPS on mid-range Android.</p><div class="glinks"><a href="https://www.mpl.live/win-patti-skill-game" target="_blank">MPL</a></div></div>
-          </article>
-          <article class="game">
-            <img src="../assets/cover-mpl.jpg" alt="" loading="lazy">
-            <div><b>MPL Bingo</b><span class="gtag">Real-time multiplayer</span><p>Real-time multiplayer bingo for India and the US: matchmaking for 100K+ matches a day at under 150 ms, bot detection, low-end phone tuning.</p><div class="glinks"><a href="https://www.mpl.live/win-patti-skill-game" target="_blank">MPL</a></div></div>
-          </article>
-          <article class="game">
-            <img src="../assets/star-chef.jpg" alt="" loading="lazy">
-            <div><b>Star Chef</b><span class="gtag">Live service</span><p>99 Games: gameplay systems, UI and Spine animation for a live-service cooking game, with 3 years of LiveOps.</p><div class="glinks"><a href="https://play.google.com/store/apps/details?id=com.NNGames.starchef_android" target="_blank">Google Play</a></div></div>
-          </article>
-          <article class="game">
-            <img src="../assets/sheroes.jpg" alt="" loading="lazy" style="object-position:center top">
-            <div><b>Sheroes: Be the Biz Mogul</b><span class="gtag">Simulation</span><p>99 Games: a business-mogul simulation with resource management, construction and progression.</p><div class="glinks"><a href="https://play.google.com/store/apps/details?id=com.NN.games.sheroes.shopping.city.sims" target="_blank">Google Play</a></div></div>
-          </article>
-          <article class="game">
-            <img src="../assets/dhoom3.jpg" alt="" loading="lazy" style="object-position:center 45%">
-            <div><b>Dhoom 3: The Game</b><span class="gtag">Runner</span><p>99 Games: the bike-chase runner of the Dhoom 3 film, with procedural tracks and tuned difficulty.</p><div class="glinks"><span class="private">Released by 99 Games</span></div></div>
-          </article>
-      </div>
-
-      <h3>My own games and prototypes</h3>
-      <div class="games">
-          <article class="game">
-            <img src="../assets/cover-royalvault.jpg" alt="" loading="lazy">
-            <div><b>Royal Vault</b><span class="gtag">Slot</span><p>A premium slot game: symbols, frame and backdrops generated with Figma AI and finished by hand; glow, paylines and light rays drawn in code.</p><div class="glinks"><span class="private">Private · demo on request</span></div></div>
-          </article>
-          <article class="game">
-            <img src="../assets/cover-spades.jpg" alt="" loading="lazy">
-            <div><b>Spades Duel</b><span class="gtag">Multiplayer card game</span><p>A 1v1 card game with power cards, built AI-first in a day: Unity client, authoritative TypeScript server and bots.</p><div class="glinks"><span class="private">Private · demo on request</span></div></div>
-          </article>
-          <article class="game">
-            <img src="../assets/cover-slots.jpg" alt="" loading="lazy">
-            <div><b>Slot Machines (3×5 and 3×3)</b><span class="gtag">Slot</span><p>Classic 20-payline slots in Unity 6 with clean C# and tests, also ported to Cocos Creator in TypeScript.</p><div class="glinks"><a href="https://github.com/abhinandand91-debug/slot-3x5-unity-showcase" target="_blank">3×5 source</a><a href="https://github.com/abhinandand91-debug/slot-3x3-unity-showcase" target="_blank">3×3 source</a></div></div>
-          </article>
-          <article class="game">
-            <img src="../assets/cover-maut.jpg" alt="" loading="lazy">
-            <div><b>Maut Ka Kuva</b><span class="gtag">Vehicle combat</span><p>Vehicle combat in a well of death: engine-force driving, drifting and weight transfer, with a football mode on the same physics.</p><div class="glinks"><span class="private">Private · demo on request</span></div></div>
-          </article>
-          <article class="game">
-            <img src="../assets/cover-toneblaster.jpg" alt="" loading="lazy" style="object-position:center bottom">
-            <div><b>ToneBlaster</b><span class="gtag">Voice-controlled</span><p>Hum musical notes to aim and fire: each note maps to a ground zone, and damage depends on landing precision.</p><div class="glinks"><span class="private">Private · demo on request</span></div></div>
-          </article>
-          <article class="game">
-            <img src="../assets/cover-1947.jpg" alt="" loading="lazy">
-            <div><b>1947</b><span class="gtag">Shooter</span><p>A 2D vertical space shooter built with Unity.</p><div class="glinks"><a href="https://github.com/abhinandand91-debug/1947Game" target="_blank">GitHub</a></div></div>
-          </article>
-      </div>
-
-      <div class="block ai"><b class="h">How AI is used in my game work</b>
-        <p>Code with Claude Code agents under my spec and review, art generated with Figma AI or drawn in code and finished by hand, and machine checks (tests, bot simulations, solvers) before anything ships. More detail on the <a href="../">full portfolio</a>.</p>
+        <div class="stats">
+          <div class="stat"><b>10+</b><span>years in Unity and C#</span></div>
+          <div class="stat"><b>9+</b><span>mobile games shipped</span></div>
+          <div class="stat"><b>100K+</b><span>multiplayer matches a day at MPL</span></div>
+          <div class="stat"><b>28 → 52</b><span>FPS on mid-range Android</span></div>
+        </div>
       </div>
     </section>
 
-    <!-- BazaarKit -->
-    <section class="card case" id="bazaarkit">
-      <div class="eyebrow">Tool 1 · AI 3D asset pipeline</div>
-      <h2>BazaarKit</h2>
-      <p class="oneliner">23 low-poly Indian bazaar assets and 2 street scenes, built entirely in code, with no model, texture or image files.</p>
+    <!-- ── Games ── -->
+    <section class="block" id="games" data-section>
+      <div class="wrap">
+        <p class="kicker">01 / Games</p>
+        <h2 class="sec-title">Games I have built</h2>
+        <p class="lede">Shipped titles at studios, my own published games and prototypes. Select a game for the details: what I built, the systems and the tech.</p>
 
-      <div class="frame tall">
-        <iframe src="../bazaarkit/" title="BazaarKit live demo" loading="lazy" allow="fullscreen"></iframe>
-      </div>
-      <p class="cap">Live demo, running in this page. Drag to orbit, pick an asset, move the Variation slider. <a href="../bazaarkit/" target="_blank">Open full screen ↗</a></p>
+        <div class="filters" role="group" aria-label="Filter games">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="shipped" aria-pressed="false">Commercial and shipped</button>
+          <button type="button" data-filter="studio" aria-pressed="false">Studio projects</button>
+          <button type="button" data-filter="indie" aria-pressed="false">Independent</button>
+          <button type="button" data-filter="proto" aria-pressed="false">Prototypes</button>
+        </div>
+        <div id="game-groups"></div>
 
-      <div class="block problem"><b class="h">The problem</b>
-        <p>Prototypes need many 3D props that look like one set. Modelling them by hand is slow, and AI 3D generators give results that are inconsistent, too heavy for mobile and unchecked: parts float, scale is wrong, the polygon count is unknown.</p>
-      </div>
+        <h3 class="sub-title" id="case-studies">Case studies from shipped games</h3>
+        <p class="sub-lede">From my work at Mobile Premier League (MPL), a real-money gaming platform with 90M+ users.</p>
 
-      <h3>What I built</h3>
-      <p>Each asset is one small JavaScript file that assembles shapes from a shared three.js kit. A seed picks one of three shape models and the colours, so one asset gives many consistent variations. Export is glTF, ready for Unity or any engine.</p>
-      <div class="loop"><span>1. Brief</span><i>→</i><span>2. AI writes the asset code</span><i>→</i><span>3. Machine check</span><i>→</i><span>4. Eye check</span><i>→</i><span>5. Fix, then export glTF</span></div>
-      <div class="grid2" style="margin-top:12px">
-        <div><img src="img/bk-auto-rickshaw.jpg" alt="Auto-rickshaw seeds 1 to 4" loading="lazy"><p class="cap">Auto-rickshaw: passenger, roof rack and goods models.</p></div>
-        <div><img src="img/bk-cow.jpg" alt="Cow seeds 1 to 4" loading="lazy"><p class="cap">Cow: standing, lying and grazing models.</p></div>
-      </div>
+        <article class="case" id="cs-bingo">
+          <div class="case-head"><h3>MPL Bingo: matchmaking at scale</h3><span class="pill live">Live title · Dec 2024 – Oct 2025</span></div>
+          <p class="tagline">Real-time multiplayer bingo for India and the US.</p>
+          <dl class="cs-grid">
+            <div><dt>Problem</dt><dd>Real-money bingo needs fast, fair matches for a very large player base, on everything from flagship to low-end phones.</dd></div>
+            <div><dt>Technical challenge</dt><dd>Matchmaking under heavy concurrent load, low latency, bots trying to game matches, and weak devices.</dd></div>
+            <div><dt>Approach</dt><dd><ul>
+              <li>Matchmaking on socket-based multiplayer.</li>
+              <li>Bot detection for anti-cheat.</li>
+              <li>Rendering and asset-loading optimisation for low-end devices.</li>
+            </ul></dd></div>
+            <div><dt>Implementation</dt><dd>Client gameplay, UI and matchmaking flows in Unity, plus Node.js backend APIs, so I owned both sides of the client-server contract.</dd></div>
+            <div class="result"><dt>Result</dt><dd><b>100K+ matches a day</b> at <b>under 150 ms</b> average latency.</dd></div>
+            <div><dt>Evidence</dt><dd class="evidence"><span class="pending">evidence pending</span>Figures from my CV. MPL's production dashboards are internal; I can walk through the design in an interview.</dd></div>
+          </dl>
+          <div class="flow" aria-label="Simplified architecture">
+            <div><b>Unity client</b><span>Gameplay, UI, matchmaking flow</span></div>
+            <i>⇄ sockets</i>
+            <div><b>Real-time multiplayer</b><span>Matchmaking, match state</span></div>
+            <i>⇄</i>
+            <div><b>Backend APIs</b><span>Node.js, game features</span></div>
+          </div>
+          <p class="flow-cap">Simplified. MPL's internal services are not shown.</p>
+        </article>
 
-      <h3>How I know it works</h3>
-      <p><code>npm run check</code> builds 12 variations of every asset and fails any that go over the triangle budget, leave their real-world footprint, don't touch the ground, have floating parts, or give a different model for the same seed. <b>All 23 assets pass.</b> The checks caught real mistakes while I built the variations: a floating luggage rack, an umbrella outside the footprint, a dome tip not touching the dome.</p>
-
-      <div class="block ai"><b class="h">How AI was used</b>
-        <p>A Claude Code skill (<code>/new-asset</code>) runs the whole loop: it writes the asset, runs the machine checks, renders a six-view review sheet beside a 1.7 m figure for scale, looks at it like a stranger would, fixes it and exports. Generate, check by machine, check by eye, fix.</p>
-      </div>
-      <div class="block limits"><b class="h">Honest limits</b>
-        <p>Deliberately low-poly and blocky. The visual review is the AI reading a screenshot; a person makes the final call on taste. No textures or rigging: static props with vertex colours.</p>
-      </div>
-    </section>
-
-    <!-- Frame Guru -->
-    <section class="card case" id="frameguru">
-      <div class="eyebrow">Tool 2 · shipped Unity tool</div>
-      <h2>Frame Guru</h2>
-      <p class="oneliner">Finds out why a Unity game drops frames on a real Android phone, and measures which fix is worth the most.</p>
-
-      <div class="frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/M_AuV-AxGtE" title="Frame Guru demo video" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-      </div>
-      <div class="actions">
-        <a class="btn btn-primary" href="https://assetstore.unity.com/packages/tools/utilities/frame-guru-find-and-fix-fps-drops-428312" target="_blank">Unity Asset Store</a>
-        <a class="btn btn-outline" href="https://xstonecold.itch.io/frame-guru" target="_blank">itch.io</a>
-        <a class="btn btn-outline" href="https://abhinand51.gumroad.com/l/frameguru" target="_blank">Gumroad</a>
-      </div>
-
-      <div class="block problem"><b class="h">The problem</b>
-        <p>"It runs fine in the Editor", and then it stutters on a real phone. The Profiler shows numbers, not reasons. Is it CPU, GPU, heat or garbage collection? Every settings change means rebuild, reinstall and test again, with no proof the fix helped.</p>
-      </div>
-
-      <h3>What I built</h3>
-      <p>One Unity Editor window that connects to an Android phone over USB and:</p>
-      <ul>
-        <li>shows live FPS, frame time, CPU threads, GPU, memory, heat, draw calls and garbage every second, with a verdict on what holds the game back;</li>
-        <li>explains every FPS drop, strongest cause first, each with a fix;</li>
-        <li>changes resolution, shadows, anti-aliasing or your own settings on the running phone, with no rebuild;</li>
-        <li><b>Find my fix:</b> tries cheaper settings on the device and ranks what each one is worth in FPS;</li>
-        <li>audits project settings, assets and C# code, and compares sessions before and after.</li>
-      </ul>
-
-      <div class="strip tall">
-        <a href="img/fg-02.jpg" target="_blank"><img src="img/fg-02.jpg" alt="The usual way: five steps of guessing" loading="lazy"></a>
-        <a href="img/fg-03.jpg" target="_blank"><img src="img/fg-03.jpg" alt="Every FPS drop explained" loading="lazy"></a>
-        <a href="img/fg-04.jpg" target="_blank"><img src="img/fg-04.jpg" alt="A clear verdict every second" loading="lazy"></a>
-        <a href="img/fg-05.jpg" target="_blank"><img src="img/fg-05.jpg" alt="Heat and throttling on the timeline" loading="lazy"></a>
-        <a href="img/fg-06.jpg" target="_blank"><img src="img/fg-06.jpg" alt="Live tuning and Find my fix" loading="lazy"></a>
-        <a href="img/fg-07.jpg" target="_blank"><img src="img/fg-07.jpg" alt="Project audit" loading="lazy"></a>
-        <a href="img/fg-08.jpg" target="_blank"><img src="img/fg-08.jpg" alt="Before vs after comparison" loading="lazy"></a>
-      </div>
-      <p class="cap">The usual way vs Frame Guru, step by step. Scroll sideways; click to enlarge.</p>
-
-      <h3>How I know it works</h3>
-      <p>Tested on a real phone (OnePlus, Qualcomm Adreno, Android 16, Vulkan) with Unity 6000.3 on macOS, and in Play mode. It passed Unity's Asset Store review and is <b>live on the Unity Asset Store</b>, as well as itch.io and Gumroad.</p>
-
-      <div class="block limits"><b class="h">Honest limits</b>
-        <p>Android only for now, no iOS. Not yet tested on Windows or Linux, Unity 2022.3, Mali or Tensor phones, or OpenGL ES; the store page says so. Some data needs a Development Build.</p>
+        <article class="case" id="cs-winpatti">
+          <div class="case-head"><h3>MPL Winpatti: tamper-proof poker on bad networks</h3><span class="pill live">Live title · Feb 2022 – Dec 2024</span></div>
+          <p class="tagline">Real-time multiplayer 3 Card Poker.</p>
+          <dl class="cs-grid">
+            <div><dt>Problem</dt><dd>In real-money poker the client can't be trusted, many players are on slow, unstable connections, and the game ran at 28 FPS on mid-range Android.</dd></div>
+            <div><dt>Technical challenge</dt><dd>Keep game state impossible to tamper with, keep matches playable when the network drops, and nearly double the frame rate on mid-range phones.</dd></div>
+            <div><dt>Approach</dt><dd><ul>
+              <li>A server-authoritative game model.</li>
+              <li>Client-server sync built for slow, unstable connections.</li>
+              <li>Performance work targeted at mid-range Android phones.</li>
+            </ul></dd></div>
+            <div><dt>Implementation</dt><dd>The server owns the game state; the Unity client sends intents and renders the state it receives, so a modified client can't change a hand.</dd></div>
+            <div class="result"><dt>Result</dt><dd>Frame rate raised from <b>28 to 52 FPS</b> on mid-range Android phones.</dd></div>
+            <div><dt>Evidence</dt><dd class="evidence"><span class="pending">evidence pending</span>Figures from my CV. Profiler captures from that period are MPL's; available to discuss in an interview.</dd></div>
+          </dl>
+          <div class="bars" role="img" aria-label="Frame rate on mid-range Android: 28 FPS before, 52 FPS after">
+            <div class="bar"><span>Before</span><div class="track"><div class="fill" style="width:46.7%"></div></div><b>28 FPS</b></div>
+            <div class="bar after"><span>After</span><div class="track"><div class="fill" style="width:86.7%"></div></div><b>52 FPS</b></div>
+          </div>
+          <p class="flow-cap">Bars scaled to 60 FPS.</p>
+        </article>
       </div>
     </section>
 
-    <!-- Script Monk -->
-    <section class="card case" id="scriptmonk">
-      <div class="eyebrow">Tool 3 · Unity Editor tool · Roslyn</div>
-      <h2>Script Monk</h2>
-      <p class="oneliner">Maps a Unity project's C# so you understand an unfamiliar codebase in minutes, not weeks.</p>
+    <!-- ── Developer tools ── -->
+    <section class="block" id="tools" data-section>
+      <div class="wrap">
+        <p class="kicker">02 / Developer tools</p>
+        <h2 class="sec-title">Tools and frameworks for Unity teams</h2>
+        <p class="lede">Products I design, test and ship for other developers: performance, code understanding, 3D content and a reusable game framework.</p>
 
-      <img class="hero" src="img/sm-flow.jpg" alt="Script Monk Game Flow view on Royal Vault" loading="lazy">
-      <p class="cap">Game Flow on my slot game Royal Vault: where the game starts and what runs next.</p>
+        <!-- Frame Guru -->
+        <article class="case" id="frameguru">
+          <div class="tool">
+            <div class="tool-media">
+              <div class="embed" data-embed="https://www.youtube-nocookie.com/embed/M_AuV-AxGtE?autoplay=1" data-title="Frame Guru demo video">
+                <button class="poster" type="button" aria-label="Play the Frame Guru demo video"><img src="../assets/frameguru.jpg" alt="" loading="lazy" width="900" height="506"><span>▶ Play demo (2 min)</span></button>
+              </div>
+              <p class="cap">Loads YouTube only when you press play.</p>
+            </div>
+            <div>
+              <div class="case-head"><h3>Frame Guru</h3><span class="pill live">Live on the Unity Asset Store</span></div>
+              <p class="tagline">Finds out why a Unity game drops frames on a real Android phone, and measures which fix is worth the most.</p>
+              <ul class="features">
+                <li>Live FPS, frame time, CPU threads, GPU, memory, heat, draw calls and garbage, every second, with a verdict on what holds the game back.</li>
+                <li>Every FPS drop explained, strongest cause first, each with a fix.</li>
+                <li>Live tuning of resolution, shadows, anti-aliasing or your own settings on the running phone, with no rebuild.</li>
+                <li>"Find my fix" tries cheaper settings on the device and ranks what each is worth in FPS.</li>
+                <li>Project audit, per-device presets and before/after comparison.</li>
+              </ul>
+              <div class="dlg-links">
+                <a class="btn btn-primary btn-sm" href="https://assetstore.unity.com/packages/tools/utilities/frame-guru-find-and-fix-fps-drops-428312" target="_blank" rel="noopener">Unity Asset Store</a>
+                <a class="btn btn-sm" href="https://xstonecold.itch.io/frame-guru" target="_blank" rel="noopener">itch.io</a>
+                <a class="btn btn-sm" href="https://abhinand51.gumroad.com/l/frameguru" target="_blank" rel="noopener">Gumroad</a>
+              </div>
+            </div>
+          </div>
+          <dl class="cs-grid">
+            <div><dt>Problem</dt><dd>"It runs fine in the Editor", then it stutters on a phone. The Profiler shows numbers, not reasons, and each settings change means rebuild, reinstall, retest.</dd></div>
+            <div><dt>Technical challenge</dt><dd>Read engine data from a running Android build, separate GPU, CPU, heat and GC causes, and change settings live without a rebuild.</dd></div>
+            <div><dt>How developers use it</dt><dd><ol class="steps">
+              <li>Open Window › Analysis › Frame Guru.</li>
+              <li>Run a Development Build on a USB phone.</li>
+              <li>Read the verdict and the explained drops.</li>
+              <li>Run "Find my fix", then save a preset.</li>
+            </ol></dd></div>
+            <div><dt>Architecture</dt><dd>A runtime in the game streams engine data over adb to a server inside the Unity Editor; the Editor window analyses it, sends tuning commands back, and exports reports. Nothing else to install.</dd></div>
+            <div class="result"><dt>Result</dt><dd>Shipped. <b>Live on the Unity Asset Store</b> since Dec 2026, also on itch.io and Gumroad.</dd></div>
+            <div><dt>Evidence</dt><dd class="evidence">Store pages above. Tested on a OnePlus phone (Adreno, Android 16, Vulkan) with Unity 6000.3 on macOS. Not yet tested on Windows, Mali or Tensor phones.</dd></div>
+          </dl>
+          <div class="flow" aria-label="Frame Guru architecture">
+            <div><b>Android phone</b><span>Game + Perf Monitor runtime (Development Build)</span></div>
+            <i>⇄ adb / USB</i>
+            <div><b>In-Editor server</b><span>Collects samples, sends tuning commands</span></div>
+            <i>→</i>
+            <div><b>Frame Guru window</b><span>Verdict, drops, tuning, Find my fix, audit</span></div>
+            <i>→</i>
+            <div><b>Outputs</b><span>Per-device presets, HTML and CSV reports</span></div>
+          </div>
+          <div class="strip" aria-label="Frame Guru walkthrough slides">
+            <a href="img/fg-02.jpg" target="_blank"><img src="img/fg-02.jpg" alt="The usual way: five steps of guessing" loading="lazy" width="720" height="900"></a>
+            <a href="img/fg-03.jpg" target="_blank"><img src="img/fg-03.jpg" alt="Every FPS drop explained with its cause" loading="lazy" width="720" height="900"></a>
+            <a href="img/fg-04.jpg" target="_blank"><img src="img/fg-04.jpg" alt="A clear verdict every second" loading="lazy" width="720" height="900"></a>
+            <a href="img/fg-05.jpg" target="_blank"><img src="img/fg-05.jpg" alt="Heat and throttling on the timeline" loading="lazy" width="720" height="900"></a>
+            <a href="img/fg-06.jpg" target="_blank"><img src="img/fg-06.jpg" alt="Live tuning and Find my fix" loading="lazy" width="720" height="900"></a>
+            <a href="img/fg-07.jpg" target="_blank"><img src="img/fg-07.jpg" alt="Project audit of settings, assets and code" loading="lazy" width="720" height="900"></a>
+            <a href="img/fg-08.jpg" target="_blank"><img src="img/fg-08.jpg" alt="Before and after session comparison" loading="lazy" width="720" height="900"></a>
+          </div>
+        </article>
 
-      <div class="block problem"><b class="h">The problem</b>
-        <p>Joining an existing Unity project means weeks of reading code before you know where the game starts, what runs every frame, how events are wired and which classes are risky to touch. Documentation is usually missing or out of date.</p>
-      </div>
+        <!-- Script Monk -->
+        <article class="case" id="scriptmonk">
+          <div class="tool">
+            <div class="tool-media">
+              <img src="img/sm-flow.jpg" alt="Script Monk Game Flow view explaining Royal Vault's startup" loading="lazy" width="1400" height="780">
+              <p class="cap">Game Flow on my slot game Royal Vault: where it starts and what runs next.</p>
+            </div>
+            <div>
+              <div class="case-head"><h3>Script Monk</h3><span class="pill">Private · Asset Store release planned</span></div>
+              <p class="tagline">Maps a Unity project's C# so you understand an unfamiliar codebase in minutes, not weeks.</p>
+              <ul class="features">
+                <li><b>Architecture visualisation:</b> class, method-call and assembly graphs.</li>
+                <li><b>Dependency discovery:</b> a "what depends on this?" impact view before you change anything.</li>
+                <li><b>Code relationships:</b> Unity messages, serialized references, events and per-frame code marked.</li>
+                <li><b>Method call tracing:</b> Game Flow explains where the game starts and what runs on load, in order.</li>
+                <li><b>Project-level exploration:</b> likely design patterns per module, and warnings that say why and what to do.</li>
+              </ul>
+            </div>
+          </div>
+          <dl class="cs-grid">
+            <div><dt>Problem</dt><dd>Joining a Unity project means weeks of reading before you know where the game starts, what runs every frame and which classes are risky to touch.</dd></div>
+            <div><dt>Technical challenge</dt><dd>Unity projects wire behaviour in code and in the Inspector. A useful map has to read both, without running the game or changing the project.</dd></div>
+            <div><dt>Approach</dt><dd>Static analysis with Roslyn over C# source, plus scenes and prefabs. Editor-only: adds nothing to builds.</dd></div>
+            <div><dt>How developers use it</dt><dd>Open the window, press Scan, then explore Game Flow, graphs and insights. In CI, batch mode fails the build on new warnings.</dd></div>
+            <div class="result"><dt>Result</dt><dd>On Royal Vault: <b>194 types</b> mapped, <b>3,970 method calls</b> traced, 63 events wired, full scan in 0.7 s.</dd></div>
+            <div><dt>Evidence</dt><dd class="evidence">Every screen in the slides below is a real scan of Royal Vault. Tested on Unity 2022.3, 6000.3 and 6000.6 on macOS.</dd></div>
+          </dl>
+          <div class="flow" aria-label="Script Monk architecture">
+            <div><b>Inputs</b><span>C# source, scenes, prefabs</span></div>
+            <i>→</i>
+            <div><b>Roslyn scan</b><span>Types, calls, events, assemblies</span></div>
+            <i>→</i>
+            <div><b>Project model</b><span>Graph, flow and rule engine</span></div>
+            <i>→</i>
+            <div><b>Views and exports</b><span>Graphs, Game Flow, insights; text, JSON, CSV</span></div>
+          </div>
+          <pre class="code" aria-label="Script Monk batch mode for CI"><span class="c"># CI: fail the build when new architecture warnings appear</span>
+<span class="k">Unity</span> -batchmode -projectPath &lt;project&gt; -executeMethod <span class="t">ScriptMonk.Batch.ScriptMonkCli.Run</span> \
+  -smOut report.txt -smFormat json -smFailOn new -logFile sm.log</pre>
+          <div class="strip" aria-label="Script Monk walkthrough slides">
+            <a href="img/sm-03.jpg" target="_blank"><img src="img/sm-03.jpg" alt="Game Flow: the game's story in order" loading="lazy" width="720" height="900"></a>
+            <a href="img/sm-04.jpg" target="_blank"><img src="img/sm-04.jpg" alt="Class and assembly dependency map" loading="lazy" width="720" height="900"></a>
+            <a href="img/sm-05.jpg" target="_blank"><img src="img/sm-05.jpg" alt="Design patterns explained per module" loading="lazy" width="720" height="900"></a>
+            <a href="img/sm-06.jpg" target="_blank"><img src="img/sm-06.jpg" alt="Warnings that say why and what to do" loading="lazy" width="720" height="900"></a>
+            <a href="img/sm-07.jpg" target="_blank"><img src="img/sm-07.jpg" alt="Method call graph" loading="lazy" width="720" height="900"></a>
+            <a href="img/sm-08.jpg" target="_blank"><img src="img/sm-08.jpg" alt="What depends on this? Impact view" loading="lazy" width="720" height="900"></a>
+          </div>
+        </article>
 
-      <h3>What I built</h3>
-      <p>An Editor-only tool that scans a project's C# with Roslyn, plus its scenes and prefabs, and shows:</p>
-      <ul>
-        <li><b>Game Flow:</b> where the game starts and what runs on load, in order, as numbered points;</li>
-        <li>class, method-call and assembly graphs, with Unity messages, events and per-frame code marked;</li>
-        <li>likely design patterns per module, and warnings (cycles, oversized classes, event leaks, lookups in Update) with why and what to do;</li>
-        <li>a "what depends on this?" impact view, and a batch mode for CI.</li>
-      </ul>
-      <p>It adds nothing to builds and changes nothing in the scanned project.</p>
+        <!-- BazaarKit -->
+        <article class="case" id="bazaarkit">
+          <div class="tool">
+            <div class="tool-media">
+              <div class="embed tall" data-embed="../bazaarkit/" data-title="BazaarKit live 3D demo">
+                <button class="poster" type="button" aria-label="Load the BazaarKit live 3D demo"><img src="../assets/cover-bazaarkit.jpg" alt="" loading="lazy" width="1280" height="720"><span>▶ Load live 3D demo</span></button>
+              </div>
+              <p class="cap">Runs in the page. Pick an asset and move the Variation slider. <a href="../bazaarkit/" target="_blank" rel="noopener">Open full screen ↗</a></p>
+            </div>
+            <div>
+              <div class="case-head"><h3>BazaarKit</h3><span class="pill live">Live demo</span></div>
+              <p class="tagline">An AI 3D asset pipeline: 23 low-poly Indian bazaar assets and 2 street scenes, written as code, checked by machine and by eye.</p>
+              <ul class="features">
+                <li>No model, texture or image files: each asset is one small three.js file built from a shared kit.</li>
+                <li>A seed picks one of three shape models and the colours, so every asset has many consistent variations.</li>
+                <li>Exports glTF for Unity or any engine.</li>
+              </ul>
+              <pre class="code" aria-label="Excerpt from the cow asset"><span class="c">// src/assets/cow.js (excerpt)</span>
+<span class="k">export const</span> meta = { id: <span class="t">'cow'</span>, name: <span class="t">'Cow'</span>, footprint: [1.1, 2.5], maxTriangles: 700 };
+<span class="k">export function</span> build({ seed = 1 } = {}) {
+  <span class="k">const</span> rnd = seeded(seed);
+  <span class="k">const</span> model = (seed - 1) % 3; <span class="c">// standing, lying, grazing</span></pre>
+            </div>
+          </div>
+          <dl class="cs-grid">
+            <div><dt>Problem</dt><dd>Prototypes need many 3D props that look like one set. AI 3D generators give inconsistent, heavy, unchecked results.</dd></div>
+            <div><dt>Technical challenge</dt><dd>Make an AI agent's output reliable: right scale, on the ground, no floating parts, within a mobile triangle budget.</dd></div>
+            <div><dt>Approach</dt><dd>A Claude Code skill writes the asset, runs the checks, renders a six-view review sheet, looks at it, fixes it, then exports.</dd></div>
+            <div><dt>Implementation</dt><dd><code>npm run check</code> builds 12 variations of every asset and fails on triangle budget, footprint, ground contact, floating parts or a seed that isn't repeatable.</dd></div>
+            <div class="result"><dt>Result</dt><dd><b>23 assets</b>, each passing all checks across <b>12 variations</b>. The checks caught real faults, like a floating luggage rack.</dd></div>
+            <div><dt>Evidence</dt><dd class="evidence">The live demo on this page. Limits: deliberately blocky, vertex colours only, no rigging.</dd></div>
+          </dl>
+          <div class="flow" aria-label="BazaarKit pipeline">
+            <div><b>1. Brief</b><span>Size, key details, variation</span></div><i>→</i>
+            <div><b>2. AI writes code</b><span>Shapes from the kit</span></div><i>→</i>
+            <div><b>3. Machine check</b><span>12 variations</span></div><i>→</i>
+            <div><b>4. Eye check</b><span>Six-view render</span></div><i>→</i>
+            <div><b>5. Export</b><span>glTF</span></div>
+          </div>
+        </article>
 
-      <div class="strip tall">
-        <a href="img/sm-02.jpg" target="_blank"><img src="img/sm-02.jpg" alt="The usual way: days of reading" loading="lazy"></a>
-        <a href="img/sm-03.jpg" target="_blank"><img src="img/sm-03.jpg" alt="The game's story, in order" loading="lazy"></a>
-        <a href="img/sm-04.jpg" target="_blank"><img src="img/sm-04.jpg" alt="A map of your code" loading="lazy"></a>
-        <a href="img/sm-05.jpg" target="_blank"><img src="img/sm-05.jpg" alt="Design patterns, explained" loading="lazy"></a>
-        <a href="img/sm-06.jpg" target="_blank"><img src="img/sm-06.jpg" alt="Every warning says why and what to do" loading="lazy"></a>
-        <a href="img/sm-07.jpg" target="_blank"><img src="img/sm-07.jpg" alt="Who calls what, at a glance" loading="lazy"></a>
-        <a href="img/sm-08.jpg" target="_blank"><img src="img/sm-08.jpg" alt="What depends on this? Impact view" loading="lazy"></a>
-      </div>
-      <p class="cap">The usual way vs Script Monk. Every screen is a real scan of Royal Vault. Scroll sideways; click to enlarge.</p>
+        <!-- Unity Framework -->
+        <article class="case" id="framework">
+          <div class="case-head"><h3>Unity Framework</h3><span class="pill">Reusable modules · source going public</span></div>
+          <p class="tagline">Plug-and-play UPM packages so every new game starts from tested foundations. Take only what the game needs; no singletons, no global state.</p>
+          <div class="modules">
+            <div class="module"><b>framework.di</b><p>Small explicit dependency injection: scopes, constructor injection, cycle and missing-dependency errors, a scene composition root.</p></div>
+            <div class="module"><b>framework.ui</b><p>uGUI screen stack, popups and dialogs with a priority queue, modal blocker, back-button routing, transitions, safe area.</p></div>
+            <div class="module"><b>framework.audio</b><p>Audio service without a singleton: pooled SFX voices, music crossfade, volume categories, mute and saved settings.</p></div>
+            <div class="module"><b>framework.save</b><p>Versioned save slots with migrations, checksums, atomic writes, backup recovery and corrupt-file quarantine.</p></div>
+            <div class="module"><b>framework.animation</b><p>Tween-library-independent presets and sequencing, with DOTween and PrimeTween adapters as separate packages.</p></div>
+            <div class="module"><b>framework.core</b><p>Shared interfaces (key-value settings storage). Depends on nothing.</p></div>
+          </div>
+          <pre class="code" aria-label="Registering services with the framework DI"><span class="c">// A game registers its services once, in an installer on the composition root.</span>
+<span class="k">public sealed class</span> <span class="t">GameInstaller</span> : Installer
+{
+    <span class="k">public override void</span> Install(ServiceContainer container)
+    {
+        container.RegisterType&lt;IWallet, Wallet&gt;();
+        container.RegisterType&lt;IDailyRewards, DailyRewards&gt;(Lifetime.Transient);
+    }
+}</pre>
+          <dl class="cs-grid" style="margin-top:20px">
+            <div><dt>Problem</dt><dd>Every prototype rebuilt the same UI, audio, save and wiring code, each time slightly differently.</dd></div>
+            <div><dt>Approach</dt><dd>Small packages with explicit dependencies; every module also works without the DI container.</dd></div>
+            <div class="result"><dt>Result</dt><dd><b>132 tests</b> (EditMode and PlayMode) on Unity 6000.3. Not built yet: an input module.</dd></div>
+          </dl>
+        </article>
 
-      <h3>How I know it works</h3>
-      <div class="stats">
-        <div class="stat"><b>194</b><span>types mapped in Royal Vault</span></div>
-        <div class="stat"><b>3,970</b><span>method calls traced</span></div>
-        <div class="stat"><b>63</b><span>events wired</span></div>
-        <div class="stat"><b>0.7 s</b><span>full scan</span></div>
-      </div>
-      <p>Tested on Unity 2022.3, 6000.3 and 6000.6 on macOS.</p>
-
-      <div class="block limits"><b class="h">Honest limits</b>
-        <p>Read from source, not recorded from a run; patterns are guesses from names and structure. Windows and Linux not tested. Code is private; live demo on request.</p>
+        <h3 class="sub-title">Open-source and smaller tools</h3>
+        <div class="mini-tools">
+          <div class="mini"><img src="../assets/cover-liveopskit.jpg" alt="LiveOpsKit release checker" loading="lazy" width="1000" height="456"><div><b>LiveOpsKit</b><p>Release checker that blocks dev builds, staging URLs and debug keystores; live-event config validator; Time Travel clock.</p><a href="https://github.com/abhinandand91-debug/LiveOpsKit" target="_blank" rel="noopener">GitHub ↗</a></div></div>
+          <div class="mini"><img src="../assets/cover-addrkit.jpg" alt="AddrKit for Unity Addressables" loading="lazy" width="1000" height="666"><div><b>AddrKit</b><p>A layer on Addressables: one-line async/await loading, automatic release, typed keys and a memory leak debugger.</p><a href="https://github.com/abhinandand91-debug/AddrKit" target="_blank" rel="noopener">GitHub ↗</a></div></div>
+          <div class="mini"><img src="../assets/cover-perfmonitor.jpg" alt="Unity Perf Monitor overlay" loading="lazy" width="1000" height="562"><div><b>Unity Perf Monitor</b><p>In-game overlay that names the bottleneck and fails CI when a build gets slower.</p><a href="https://github.com/abhinandand91-debug/unity-perf-monitor" target="_blank" rel="noopener">GitHub ↗</a></div></div>
+          <div class="mini"><img src="../assets/cover-sfg.jpg" alt="Serialized Field Guard" loading="lazy" width="1000" height="666"><div><b>Serialized Field Guard</b><p>Detects renamed serialized fields, counts the assets they would break and adds FormerlySerializedAs automatically.</p><span class="private-note">Private · demo on request</span></div></div>
+        </div>
       </div>
     </section>
 
-    <section class="card intro">
-      <h2 style="font-size:20px">Thanks for reading</h2>
-      <p>I'm happy to demo any of these live or walk through the code.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="../">Full portfolio</a>
-        <a class="btn btn-outline" href="https://www.linkedin.com/in/abhinandand91">LinkedIn</a>
+    <!-- ── Experience ── -->
+    <section class="block" id="experience" data-section>
+      <div class="wrap">
+        <p class="kicker">03 / Experience</p>
+        <h2 class="sec-title">Experience</h2>
+        <p class="lede">10+ years across live mobile games, real-money multiplayer, simulation and tools.</p>
+
+        <ol class="timeline">
+          <li>
+            <div class="job-head"><h3>Indie games, Unity packages and AI-first projects</h3><span class="org">Independent · JS Studio</span></div>
+            <p class="job-when">Aug 2026 – Present · Remote</p>
+            <ul class="job-list">
+              <li>Games on itch.io, and Google Play releases of Mega Merge 2048 and Ultimate Bingo (builds, listings, privacy policies, Play Billing).</li>
+              <li>Onet Connect for Android and WebGL (YouTube Playables) from one codebase, with a JavaScript bridge.</li>
+              <li>Reusable modules (wallet, daily rewards, save, timers, GameKit UI) shared across puzzle, slot, shooter and racing prototypes.</li>
+              <li>Frame Guru on the Unity Asset Store; Script Monk, LiveOpsKit and AddrKit.</li>
+            </ul>
+          </li>
+          <li>
+            <div class="job-head"><h3>Co-founder and Full-Stack Developer</h3><span class="org">PlugsPoint</span></div>
+            <p class="job-when">Apr 2026 – Present · India</p>
+            <ul class="job-list">
+              <li>Peer-to-peer EV charging marketplace: TypeScript backend with 39 REST APIs (Node.js, Express, Prisma, PostgreSQL).</li>
+              <li>Razorpay wallet with HMAC-verified webhooks, so a payment is never credited twice; live sessions over WebSockets.</li>
+              <li>Kotlin and Jetpack Compose Android app for drivers and hosts.</li>
+            </ul>
+          </li>
+          <li>
+            <div class="job-head"><h3>Senior Game Developer</h3><span class="org">Agapi</span></div>
+            <p class="job-when">Dec 2025 – Jul 2026 · Dubai, UAE</p>
+            <ul class="job-list">
+              <li>Delivered a mobile slot game from concept to release on a tight deadline, in Cocos Creator and TypeScript, an engine I picked up on the job.</li>
+              <li>Built the core game flow and a modular gameplay framework so new developers could contribute faster.</li>
+              <li>Defined client-server request and response contracts with the backend team; shipped Android and WebGL from one codebase.</li>
+            </ul>
+          </li>
+          <li class="key">
+            <div class="job-head"><h3>Senior Development Engineer III</h3><span class="org">Mobile Premier League (MPL)</span></div>
+            <p class="job-when">Feb 2022 – Oct 2025 · Bangalore, India</p>
+            <p class="job-sum">Live real-time multiplayer games and shared SDK work in Unity and C# for India and the US (platform with 90M+ users), in a Scrum team with product, design, backend and QA.</p>
+            <div class="subrole"><h4>Bingo: real-time multiplayer<span>Dec 2024 – Oct 2025</span></h4>
+              <ul class="job-list">
+                <li>Matchmaking for <b>100K+ matches a day</b> on socket-based multiplayer, at <b>under 150 ms</b> average latency.</li>
+                <li>Bot detection for anti-cheat; rendering and asset-loading optimisation for low-end devices.</li>
+                <li>Node.js backend APIs alongside the Unity client, owning both sides of the contract; supported live releases.</li>
+              </ul></div>
+            <div class="subrole"><h4>Winpatti: multiplayer 3 Card Poker<span>Feb 2022 – Dec 2024</span></h4>
+              <ul class="job-list">
+                <li>Server-authoritative game model so players could not tamper with game state.</li>
+                <li>Client-server sync that kept games playable on slow, unstable connections.</li>
+                <li>Frame rate raised from <b>28 to 52 FPS</b> on mid-range Android.</li>
+              </ul></div>
+            <div class="subrole"><h4>Unity SDK and native integration</h4>
+              <ul class="job-list">
+                <li>A shared SDK bridging native Android and iOS with Unity, used across MPL's games, with APIs teams could adopt without reworking code.</li>
+                <li>Code review and architecture discussions across the native and Unity layers.</li>
+              </ul></div>
+          </li>
+          <li>
+            <div class="job-head"><h3>Autonomy Researcher (Unity Developer)</h3><span class="org">New Space Research and Technologies</span></div>
+            <p class="job-when">Aug 2020 – Mar 2022 · Bangalore, India</p>
+            <ul class="job-list">
+              <li>Owned the architecture of a 3D combat flight simulator used to train defence personnel, with enemy AI trained using Unity ML-Agents.</li>
+              <li>Drone simulation systems; low-latency controls with UDP networking and Rewired input; LODs and rendering optimisation for a steady frame rate.</li>
+            </ul>
+          </li>
+          <li class="key">
+            <div class="job-head"><h3>Game Developer → Senior Game Developer</h3><span class="org">99 Games</span></div>
+            <p class="job-when">Nov 2015 – Aug 2020 · Udupi, India</p>
+            <p class="job-sum">Joined as Game Developer and was promoted to Senior Game Developer. Simulation, runner and puzzle games shipped and updated on Google Play and the App Store.</p>
+            <ul class="job-list">
+              <li><strong>Star Chef</strong> (live service): gameplay systems, UI and Spine animation; 3 years of LiveOps; Unity IAP, AdMob and Firebase Analytics; Node.js backend APIs; faster asset loading.</li>
+              <li><strong>Sheroes</strong> (Mogul): resource management, construction, character simulation and progression. <strong>Dhoom 3</strong>: procedural tracks, object pooling, difficulty curves.</li>
+              <li><strong>Fruit Link</strong> and <strong>Bubble Shooter</strong>: core gameplay, procedural levels, scoring, and bots for balancing and hack detection.</li>
+              <li>Unity Editor tools used across projects: level generators, an art-to-prefab pipeline, and Jenkins CI build automation for Android and iOS. Mentored junior developers.</li>
+            </ul>
+          </li>
+        </ol>
+
+        <h3 class="sub-title">Speaking and teaching</h3>
+        <div class="talks">
+          <div class="talk"><span>2018 · Conference talk</span><b>Game Programming Design Patterns</b><p>India Game Developer Conference (IGDC), Hyderabad.</p></div>
+          <div class="talk"><span>2018–19 · Guest lecturer</span><b>Game development for engineering students</b><p>NITTE College and MIT Manipal.</p></div>
+        </div>
       </div>
     </section>
 
-    <footer>Abhinandan Dharmadhikari · <a href="../">abhinandand91-debug.github.io</a></footer>
+    <!-- ── Skills ── -->
+    <section class="block" id="skills" data-section>
+      <div class="wrap">
+        <p class="kicker">04 / Skills</p>
+        <h2 class="sec-title">Technical skills</h2>
+        <p class="lede">What I use in production.</p>
+        <div class="skill-grid">
+          <div class="skill"><h3>Game development</h3><ul class="chips"><li class="chip">Unity (2D, 3D)</li><li class="chip">C#</li><li class="chip">C / C++</li><li class="chip">Cocos Creator</li><li class="chip">TypeScript</li><li class="chip">LibGDX</li><li class="chip">Spine</li><li class="chip">ML-Agents</li></ul></div>
+          <div class="skill"><h3>Multiplayer and networking</h3><ul class="chips"><li class="chip">Server-authoritative state</li><li class="chip">Matchmaking</li><li class="chip">Anti-cheat</li><li class="chip">Photon</li><li class="chip">Mirror</li><li class="chip">WebSockets</li><li class="chip">Socket.IO</li><li class="chip">TCP / UDP</li></ul></div>
+          <div class="skill"><h3>Architecture</h3><ul class="chips"><li class="chip">SOLID</li><li class="chip">Design patterns</li><li class="chip">Dependency injection</li><li class="chip">Modular architecture</li><li class="chip">ScriptableObjects</li><li class="chip">Addressables</li><li class="chip">UPM packages</li></ul></div>
+          <div class="skill"><h3>Performance</h3><ul class="chips"><li class="chip">Unity Profiler</li><li class="chip">Job System</li><li class="chip">Burst</li><li class="chip">DOTS / ECS</li><li class="chip">Memory and allocation control</li><li class="chip">Object pooling</li><li class="chip">Low-end device tuning</li></ul></div>
+          <div class="skill"><h3>Live games</h3><ul class="chips"><li class="chip">LiveOps</li><li class="chip">Unity IAP</li><li class="chip">Google Play Billing</li><li class="chip">AdMob</li><li class="chip">Firebase Analytics</li><li class="chip">Crashlytics</li></ul></div>
+          <div class="skill"><h3>Backend and platform</h3><ul class="chips"><li class="chip">Node.js</li><li class="chip">Express</li><li class="chip">PostgreSQL</li><li class="chip">Prisma</li><li class="chip">REST APIs</li><li class="chip">Native Android / iOS bridging</li><li class="chip">Kotlin</li></ul></div>
+          <div class="skill"><h3>Tools and delivery</h3><ul class="chips"><li class="chip">Git</li><li class="chip">Jenkins CI</li><li class="chip">Rider</li><li class="chip">Android Studio</li><li class="chip">Xcode</li><li class="chip">Unity build automation</li></ul></div>
+          <div class="skill"><h3>AI-assisted development</h3><ul class="chips"><li class="chip">Claude Code</li><li class="chip">Cursor</li><li class="chip">Gemini</li><li class="chip">AI Studio</li><li class="chip">Figma AI</li><li class="chip">Agent rules and skills</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Contact ── -->
+    <section class="block contact" id="contact" data-section>
+      <div class="wrap">
+        <p class="kicker">05 / Contact</p>
+        <h2>Have a game engineering challenge or an interesting opportunity? Let's connect.</h2>
+        <div class="contact-links">
+          <a class="btn btn-primary" href="mailto:abhinandand91@gmail.com">abhinandand91@gmail.com</a>
+          <a class="btn" href="https://www.linkedin.com/in/abhinandand91" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/abhinandand91-debug" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://xstonecold.itch.io/" target="_blank" rel="noopener">itch.io</a>
+        </div>
+        <div class="focus-box">
+          <b>Current focus</b>
+          <p>Senior Unity, multiplayer and game-tools roles. Open to relocating (Dubai / UAE and worldwide) or remote; available immediately.</p>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <span>© 2026 Abhinandan Dharmadhikari</span>
+      <span><a href="../">Full profile</a> · <a href="../classic.html">Classic site</a></span>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top">↑</button>
+
+  <dialog class="detail" id="game-dialog" aria-labelledby="dlg-title">
+    <div class="dlg-head"><h3 id="dlg-title"></h3><button class="dlg-close" type="button">Close</button></div>
+    <div class="dlg-body" id="dlg-body"></div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="work.js"></script>
 </body>
 </html>

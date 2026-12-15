@@ -18,6 +18,74 @@
       { id: "proto", title: "Experimental prototypes", text: "Short builds that test one idea. Not released." },
     ],
 
+    // Design and visual work. Only real exported assets; provenance comes from each project's README or CREDITS.
+    // Fields: images are in img/design/; game is the id of the game that uses the art.
+    design: [
+      {
+        id: "royal-vault-art", title: "Royal Vault slot art", tool: "Figma AI, finished by hand", category: "Game art",
+        game: "royal-vault", cover: "rv-symbols",
+        summary: "The full art set for a 1920s art deco slot game: 14 reel symbols, the machine frame, logo, popups, jackpot plaques and seven story backdrops.",
+        process: [
+          "Generated each asset with Figma AI, then finished it by hand and exported it at game size.",
+          "Glow, paylines, light rays and console buttons are drawn in code in Unity, not baked into the art.",
+        ],
+        images: [
+          ["rv-symbols", "The 14 reel symbols"],
+          ["rv-ui", "Popups, jackpot plaques, coin, level bar, logo, reel frame"],
+          ["rv-machine-bg", "Machine background"],
+          ["rv-story-cover", "Story cover"],
+          ["rv-story-1", "Story backdrop 1"], ["rv-story-2", "Story backdrop 2"], ["rv-story-3", "Story backdrop 3"],
+          ["rv-story-4", "Story backdrop 4"], ["rv-story-5", "Story backdrop 5"], ["rv-story-6", "Story backdrop 6"],
+        ],
+        note: "Licensed third-party characters used in the game are not shown.",
+      },
+      {
+        id: "bingo-ui-kit", title: "Ultimate Bingo UI kit", tool: "Figma Make", category: "Game UI",
+        game: "ultimate-bingo", cover: "bingo-buttons",
+        summary: "A production UI kit for a timed bingo game: buttons with pressed states, toggles, tabs, sliders, balls, board cells, HUD, dialogs, power-ups and four screen backgrounds.",
+        process: [
+          "Generated the kit in Figma Make as 2x PNGs with a 40 px safety gutter.",
+          "A Python import tool crops the gutters, rewrites the 9-slice borders for the cropped sprites and makes white versions of 12 glyph icons.",
+          "110 sprites in the Unity project, wired into the game's screens.",
+        ],
+        images: [
+          ["bingo-buttons", "Buttons, toggles, tabs, sliders and progress bars"],
+          ["bingo-balls-board", "Balls and board cells"],
+          ["bingo-hud-icons", "HUD, icons, power-ups and dialogs"],
+          ["bingo-bg-menu", "Menu background"], ["bingo-bg-game", "Game background"],
+          ["bingo-bg-result", "Result background"], ["bingo-bg-shop", "Shop background"],
+        ],
+      },
+      {
+        id: "teen-patti-art", title: "Teen Patti Royale art in code", tool: "Drawn in code (Unity Editor tool)", category: "Procedural art",
+        game: "teen-patti", cover: "tp-palette-lobby-figma",
+        summary: "None of the art is painted: a Unity Editor tool draws the room, tables, panels, buttons, crown, coins, chips, cards and suits in code, so a look can be compared and changed in seconds.",
+        process: [
+          "One Editor menu regenerates every sprite; another renders the room and table in every palette side by side.",
+          "Felt, rail, lattice and room colours are data, so a new palette is a few lines.",
+        ],
+        images: [
+          ["tp-palette-lobby-figma", "Lobby in the chosen palette"],
+          ["tp-palette-table-figma", "Table in the chosen palette"],
+          ["tp-lobby-midnight", "Lobby, midnight"], ["tp-table-midnight", "Table, midnight"],
+          ["tp-lobby-emerald", "Lobby, emerald"], ["tp-table-emerald", "Table, emerald"],
+          ["tp-lobby-cognac", "Lobby, cognac"], ["tp-table-cognac", "Table, cognac"],
+          ["tp-lobby-plum", "Lobby, plum"], ["tp-table-plum", "Table, plum"],
+          ["tp-lobby-onyx", "Lobby, onyx"], ["tp-table-onyx", "Table, onyx"],
+        ],
+      },
+    ],
+
+    // Public source only. Private repositories are not listed.
+    code: [
+      { name: "onet-connect-unity-showcase", text: "Onet Connect in Unity 6: pure C# rules, 60 solver-checked levels, code-generated art and effects, tests." },
+      { name: "RoyalVault", text: "A 1920s art deco slot game in Unity 6: data-driven machines, plug-in features, 95% RTP maths, boot and game scenes." },
+      { name: "serverlink-unity", text: "Client connection layer for server-authoritative games: reconnect, session resume, requests applied once, ordered events." },
+      { name: "AddrKit", text: "A toolkit on top of Unity Addressables: one-line loading, automatic release, generated keys, analyzer and debug tools." },
+      { name: "LiveOpsKit", text: "Editor tools that stop LiveOps and release mistakes: release checker, live-event config validator, time travel clock." },
+      { name: "unity-perf-monitor", text: "In-game overlay that names the bottleneck and fails CI when a build gets slower." },
+    ],
+
     games: [
       // ── Commercial and shipped ──
       {
@@ -181,7 +249,7 @@
         tech: ["Unity", "C#", "Slots", "Figma AI"],
         summary: "A premium slot game with free spins, big wins and a treasury board.",
         contribution: ["Symbols, frame, logo and story backdrops generated with Figma AI and finished by hand; glow, paylines and light rays drawn in code."],
-        links: [],
+        links: [["Source", GH + "RoyalVault"]],
       },
       {
         id: "slots", group: "indie", title: "Slot Machines (3×5 and 3×3)", genre: "Classic slots",

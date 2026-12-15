@@ -177,8 +177,9 @@ dialog.detail::backdrop { background: rgba(4, 6, 9, .72); backdrop-filter: blur(
 .strip { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin-top: 24px; position: relative; scrollbar-width: none; }
 .strip::-webkit-scrollbar { display: none; }
 .strip > * { flex: none; scroll-snap-align: start; }
-.strip img { height: 340px; width: auto; border-radius: 6px; border: 1px solid var(--line); display: block; }
-.strip figure { margin: 0; }
+.strip img { height: 340px; width: auto; max-width: none; border-radius: 6px; border: 1px solid var(--line); display: block; }
+/* The image sets the slide width; the caption wraps under it */
+.strip figure { margin: 0; width: min-content; }
 .strip figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; max-width: 600px; }
 .strip:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .slides { position: relative; margin-top: 24px; }

@@ -10,6 +10,17 @@ window.CONTENT = {
   role: "Senior Full-Stack and Unity Developer",
   tagline: "I build across the whole stack: the Unity client, real-time networking, Node.js and TypeScript backends with payments, native Android apps and the tools that keep it all fast. 10+ years in C#, 9+ mobile games shipped.",
   location: "Sangli, India · Open to relocation worldwide or remote · Available immediately",
+  // Used by the LinkedIn-style page (index.html / profile.js); classic.html ignores these
+  headline: "Senior Full-Stack and Unity Developer | Live Games, Multiplayer, C# | AI-first prototyping | Author of Frame Guru and Script Monk",
+  cover: "assets/cover-aipipeline.jpg",
+  statline: "10+ years in Unity & C# · 9+ mobile games shipped · 100K+ multiplayer matches a day",
+  about: [
+    "Senior full-stack and Unity developer with 10+ years in C# and 9+ mobile games shipped, including titles at Mobile Premier League (MPL, 90M+ users). I build across the whole stack: the Unity client, real-time multiplayer running 100K+ matches a day at under 150 ms, Node.js and TypeScript backends with payments, native Android apps, and the tools that keep it all fast.",
+    "Today I work AI-first. AI coding agents run on written project rules and reusable skills; tests, bot simulation and my own review gate every change. That is how Spades Duel went from a one-page design to a playable client, server and bots in a day, and how I build Unity tools like Frame Guru and Script Monk for other developers.",
+  ],
+  showreel: { src: "assets/showreel.mp4", poster: "assets/showreel-poster.jpg", title: "Showreel: how I build games with AI", text: "4 minutes: my AI setup and rules, the idea-to-playable pipeline, Spades Duel, AI art with Figma, editor automation, the games, and Frame Guru and Script Monk." },
+  featured: ["Frame Guru", "Script Monk", "Spades Duel"], // titles of projects below
+  aiSkills: ["Claude Code", "Cursor", "Project rules (CLAUDE.md)", "Reusable agent skills", "Bot simulation & replay tests", "Figma AI", "Figma Make", "Roslyn analysis"],
   stats: [
     { n: "10+", l: "YEARS IN UNITY & C#" },
     { n: "9+", l: "MOBILE GAMES SHIPPED" },
@@ -163,6 +174,21 @@ window.CONTENT = {
 
     // ── More games and prototypes ──
     {
+      title: "Spades Duel", layer: "network", dir: "prototypes", source: "private", img: "assets/cover-spades.jpg",
+      text: "A 1v1 card game with power cards, built AI-first from a one-page design to a playable build in a day: Unity client, authoritative TypeScript server and bots. One rules engine in C# and TypeScript, proven identical by 45 C# and 35 TypeScript tests and 40 replays. A 1,000-game bot simulation found zero illegal moves and flagged a weak power card before playtest.",
+      tags: ["Unity", "C#", "TypeScript", "Multiplayer", "Tests", "AI agents"],
+    },
+    {
+      title: "Maut Ka Kuva", layer: "client", dir: "prototypes", source: "private", img: "assets/cover-maut.jpg",
+      text: "Vehicle combat in a well of death: engine-force driving, tyre friction, drifting and weight transfer on a simulation clock ready for netcode. The same physics powers a football mode.",
+      tags: ["Unity", "C#", "Physics", "Vehicles"],
+    },
+    {
+      title: "Royal Vault", layer: "client", dir: "games", source: "private", img: "assets/cover-royalvault.jpg",
+      text: "A premium slot game whose symbols, frame, logo and story backdrops were generated with Figma AI and finished by hand; glow, paylines and light rays are drawn in code.",
+      tags: ["Unity", "C#", "Slots", "Figma AI"],
+    },
+    {
       title: "Slot Machines (3×5 and 3×3)", layer: "client", img: "assets/cover-slots.jpg", icon: "cherry", dir: "games", source: "github",
       text: "Classic 20-payline slot machines in Unity 6 with clean, SOLID C#, code-generated placeholder art and sound, and tests. Also ported to Cocos Creator 3.8 in TypeScript.",
       tags: ["Unity", "C#", "Cocos Creator", "TypeScript", "Tests"],
@@ -221,7 +247,7 @@ window.CONTENT = {
     { from: "04.2026", to: "PRESENT", company: "PlugsPoint", role: "Co-founder & Full-Stack Developer", place: "India",
       points: ["TypeScript backend with 39 REST APIs", "Razorpay wallet with HMAC-verified webhooks", "Kotlin Android app for drivers and hosts"] },
     { from: "08.2026", to: "PRESENT", company: "Independent", icon: "rocket", role: "Agentic-first games & Unity tools", place: "Remote",
-      points: ["2 games on Google Play, 6 on itch.io", "Open-source UPM packages: LiveOpsKit, AddrKit", "Frame Guru: Unity performance tool, on sale on itch.io and Gumroad"] },
+      points: ["2 games on Google Play, 6 on itch.io", "Open-source UPM packages: LiveOpsKit, AddrKit", "Frame Guru: Unity performance tool, on sale on itch.io and Gumroad", "Script Monk: Roslyn architecture analyser for Unity", "Spades Duel: client, server and bots from a one-page design in a day"] },
   ],
 
   // The five layers of the page, top of the stack first

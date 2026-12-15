@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abhinandan Dharmadhikari — Senior Full-Stack and Unity Developer</title>
+  <meta name="description" content="Senior full-stack and Unity developer: Unity client, real-time networking, Node.js/TypeScript backends with payments, Kotlin Android apps, native SDKs and performance tools. 10+ years in C#.">
+  <meta property="og:title" content="Abhinandan Dharmadhikari — Senior Full-Stack and Unity Developer">
+  <meta property="og:description" content="Tap once and follow the request through the whole game stack.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://abhinandand91-debug.github.io/">
+  <meta property="og:image" content="https://abhinandand91-debug.github.io/assets/profile.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="#hero">AD<span>/stack</span></a>
+    <nav aria-label="Sections">
+      <a href="#client" data-l="client">Client</a>
+      <a href="#network" data-l="network">Network</a>
+      <a href="#server" data-l="server">Server</a>
+      <a href="#platform" data-l="platform">Platform</a>
+      <a href="#tools" data-l="tools">Tools</a>
+      <a href="#career">Career</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn solid cv" download>Résumé ↓</a>
+  </header>
+
+  <main id="main">
+    <section id="hero" class="hero">
+      <div class="intro">
+        <div class="who">
+          <img id="photo" alt="" width="64" height="64">
+          <div><strong id="name"></strong><span id="role"></span></div>
+        </div>
+        <h1>One tap.<br>I build <em>everything</em><br>it travels through.</h1>
+        <p id="tagline" class="lead"></p>
+        <p id="where" class="where"></p>
+        <div class="row">
+          <a class="btn solid" href="#client">See the work</a>
+          <a class="btn" href="#contact">Hire me</a>
+        </div>
+      </div>
+
+      <div class="sim" aria-labelledby="sim-h">
+        <h2 id="sim-h">Try it: claim a reward</h2>
+        <ol class="plates" id="plates"></ol>
+        <div class="controls">
+          <button class="btn solid" id="tap" type="button">▶ Tap “Claim”</button>
+          <label><input type="checkbox" id="cheat"> Cheat the score</label>
+          <label><input type="checkbox" id="lossy"> Bad network</label>
+        </div>
+        <div class="readout">
+          <span>Wallet <b id="wallet">100</b></span>
+          <span id="verdict" role="status">Waiting for a tap</span>
+        </div>
+        <ol class="log" id="log" aria-live="polite"></ol>
+        <p class="note">A small simulation in your browser, showing how I design server-authoritative features. No real server is called.</p>
+      </div>
+    </section>
+
+    <ul class="stats" id="stats"></ul>
+    <div id="layers"></div>
+
+    <section id="index" class="block">
+      <h2>Every project, one list</h2>
+      <p class="sub">For a quick scan. Filter by layer.</p>
+      <div class="chips" id="filters"></div>
+      <div class="table" id="table"></div>
+    </section>
+
+    <section id="career" class="block">
+      <h2>Commit history</h2>
+      <p class="sub">Newest first.</p>
+      <ol class="gitlog" id="gitlog"></ol>
+      <div class="two">
+        <div><h3>Speaking &amp; teaching</h3><div id="talks"></div></div>
+        <div><h3>Education</h3><div id="edu"></div><h3>Languages</h3><p id="langs"></p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="block contact">
+      <h2>Need someone who can own the whole feature?</h2>
+      <p class="sub">Client, server and the contract between them.</p>
+      <dl id="links"></dl>
+      <div class="row">
+        <a class="btn solid cv" download>Download résumé ↓</a>
+        <button class="btn" type="button" id="copy">Copy email</button>
+      </div>
+    </section>
+  </main>
+
+  <aside class="bless" id="bless" aria-label="With the blessings of"></aside>
+  <footer id="foot"></footer>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

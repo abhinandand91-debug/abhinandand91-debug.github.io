@@ -217,21 +217,10 @@ window.CONTENT = {
       tags: ["Unity", "C#"],
     },
 
-    // ── PlugsPoint (EV charging startup, co-founder) ──
-    {
-      title: "PlugsPoint backend", layer: "server", dir: "work", source: "private",
-      text: "Peer-to-peer EV charging marketplace, co-founded. 39 REST APIs in TypeScript (Node.js, Express, Prisma, PostgreSQL) on Railway: role-based JWT auth, bookings, queues, wallet and admin. Razorpay top-ups verified by HMAC and webhooks so a payment is never credited twice; live charging sessions over WebSockets.",
-      tags: ["Node.js", "TypeScript", "PostgreSQL", "Prisma", "WebSockets"],
-    },
     {
       title: "Game APIs at MPL and 99 Games", layer: "server", dir: "work", source: "work",
       text: "Node.js backend APIs built alongside the Unity client for live game features at Mobile Premier League and on Star Chef, owning both sides of the client-server contract.",
       tags: ["Node.js", "REST APIs", "Unity", "LiveOps"],
-    },
-    {
-      title: "ChargeMate Android app", layer: "platform", dir: "prototypes", source: "private",
-      text: "The PlugsPoint app for drivers and hosts: Kotlin and Jetpack Compose with Retrofit, Room and Google Maps.",
-      tags: ["Kotlin", "Android", "Jetpack Compose"],
     },
   ],
 
@@ -245,8 +234,6 @@ window.CONTENT = {
       points: ["100K+ matches/day under 150 ms", "Node.js APIs alongside the Unity client", "Server-authoritative poker", "Unity SDK for native Android/iOS"] },
     { from: "12.2025", to: "07.2026", company: "Agapi", icon: "cherry", role: "Senior Game Developer", place: "Dubai, UAE",
       points: ["Slot game from concept to release", "Cocos Creator + TypeScript", "Client-server API contracts with backend"] },
-    { from: "04.2026", to: "PRESENT", company: "PlugsPoint", role: "Co-founder & Full-Stack Developer", place: "India",
-      points: ["TypeScript backend with 39 REST APIs", "Razorpay wallet with HMAC-verified webhooks", "Kotlin Android app for drivers and hosts"] },
     { from: "08.2026", to: "PRESENT", company: "Independent", icon: "rocket", role: "Agentic-first games & Unity tools", place: "Remote",
       points: ["2 games on Google Play, 6 on itch.io", "Open-source UPM packages: LiveOpsKit, AddrKit", "Frame Guru: Unity performance tool, on sale on itch.io and Gumroad", "Script Monk: Roslyn architecture analyser for Unity", "Spades Duel: client, server and bots from a one-page design in a day"] },
   ],
@@ -257,7 +244,7 @@ window.CONTENT = {
       stack: ["Unity 2D & 3D", "C#", "Cocos Creator", "TypeScript", "Spine", "Unity ML-Agents", "ScriptableObjects", "LiveOps"] },
     { id: "network", name: "Network", title: "What keeps players in sync", text: "Real-time multiplayer that stays playable on bad connections.",
       stack: ["Server-authoritative state", "Matchmaking", "Anti-cheat", "WebSockets", "Socket.IO", "TCP / UDP", "Photon", "Mirror"] },
-    { id: "server", name: "Server & data", title: "What decides the truth", text: "APIs, auth, payments and databases. Node.js game APIs at MPL and 99 Games, and a full backend at PlugsPoint.",
+    { id: "server", name: "Server & data", title: "What decides the truth", text: "APIs, auth, payments and databases. Node.js game APIs at MPL and 99 Games.",
       stack: ["Node.js", "Express", "REST APIs", "PostgreSQL", "Prisma", "JWT auth", "Payment webhooks", "Railway"] },
     { id: "platform", name: "Platform & SDK", title: "What reaches the device", text: "Native Android and iOS, SDKs other teams build on, and low-end phone tuning.",
       stack: ["Unity SDK design", "Native Android / iOS bridging", "Kotlin", "Java", "Jetpack Compose", "Firebase", "Crashlytics"] },

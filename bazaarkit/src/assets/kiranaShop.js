@@ -1,4 +1,5 @@
 import { Builder, PALETTE as P, seeded } from '../kit/core.js';
+import { rooftop } from '../kit/rooftop.js';
 
 export const meta = { id: 'kirana-shop', name: 'Kirana shop', footprint: [4, 4], maxTriangles: 3500 };
 
@@ -68,10 +69,22 @@ export function build({ seed = 1 } = {}) {
   b.box(4, 0.12, 2.9, trim, { at: [0, 5.1, -0.35] });
   b.box(4, 0.35, 0.15, wall, { at: [0, 5.33, 1.02] });
   b.box(4, 0.35, 0.15, wall, { at: [0, 5.33, -1.72] });
-  const tankX = rnd() < 0.5 ? -1.1 : 1.1;
-  for (const dx of [-0.3, 0.3]) b.box(0.1, 0.35, 0.7, P.iron, { at: [tankX + dx, 5.33, -0.7] });
-  b.cylinder(0.45, 0.45, 0.75, P.black, { at: [tankX, 5.88, -0.7], segments: 10 });
-  b.cylinder(0.12, 0.45, 0.14, P.black, { at: [tankX, 6.32, -0.7], segments: 10 });
+  // Three models by seed: 1 water tank on the roof, 2 tank plus a balcony on the upper floor, 3 rooftop room.
+  const model = (seed - 1) % 3;
+  if (model < 2) {
+    const tankX = rnd() < 0.5 ? -1.1 : 1.1;
+    for (const dx of [-0.3, 0.3]) b.box(0.1, 0.35, 0.7, P.iron, { at: [tankX + dx, 5.33, -0.7] });
+    b.cylinder(0.45, 0.45, 0.75, P.black, { at: [tankX, 5.88, -0.7], segments: 10 });
+    b.cylinder(0.12, 0.45, 0.14, P.black, { at: [tankX, 6.32, -0.7], segments: 10 });
+  } else {
+    rooftop(b, 2, 5.16, wall);
+  }
+  if (model === 1) {
+    b.box(3.6, 0.1, 0.55, trim, { at: [0, 3.41, 1.3] }); // balcony slab on the shop roof edge
+    for (let i = 0; i <= 8; i++) b.box(0.04, 0.6, 0.04, P.iron, { at: [-1.75 + i * 0.4375, 3.76, 1.54] });
+    b.box(3.6, 0.05, 0.05, P.iron, { at: [0, 4.08, 1.54] });
+    b.box(1.6, 0.4, 0.02, rnd.pick([P.red, P.blue, P.yellow]), { at: [0.6, 3.86, 1.57] }); // drying sari on the rail
+  }
 
   const group = b.build(meta.name);
   group.userData.light = [0, 2.1, 0.6];

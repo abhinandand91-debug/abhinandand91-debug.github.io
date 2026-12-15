@@ -4,13 +4,17 @@ export const meta = { id: 'water-tanker', name: 'Water tanker', footprint: [2.4,
 
 const LABELS = ['पीने का पानी', 'DRINKING WATER', 'जल सेवा'];
 
+// Three models by seed: 1 water tanker, 2 steel milk tanker, 3 water tanker with a roof carrier and a 'HORN OK PLEASE' board.
+
 // Nose points to +Z.
 export function build({ seed = 1 } = {}) {
   const b = new Builder();
   const rnd = seeded(seed);
   const cab = [P.red, P.orange, P.teal, P.yellow][seed % 4];
-  const tank = [P.blue, P.white, P.green][seed % 3];
-  const band = [P.white, P.blue, P.yellow][seed % 3];
+  const model = (seed - 1) % 3;
+  const tank = model === 1 ? P.steel : [P.blue, P.white, P.green][seed % 3];
+  const band = model === 1 ? P.iron : [P.white, P.blue, P.yellow][seed % 3];
+  const label = model === 1 ? 'दूध  MILK' : LABELS[seed % LABELS.length];
 
   for (const z of [-1.95, -0.95, 1.85]) {
     for (const x of [-0.88, 0.88]) b.wheel([x, 0.48, z], 0.48, 0.32);
@@ -43,7 +47,7 @@ export function build({ seed = 1 } = {}) {
   // lettering on both flanks
   for (const side of [-1, 1]) {
     b.box(0.06, 0.52, 2.3, P.white, { at: [side * 0.97, y, -0.85] });
-    b.sign(LABELS[seed % LABELS.length], 2.2, 0.46, 0xf7f2e7, 0x1d4f9c, { at: [side * 1.005, y, -0.85], rot: [0, side * Math.PI / 2, 0] });
+    b.sign(label, 2.2, 0.46, 0xf7f2e7, 0x1d4f9c, { at: [side * 1.005, y, -0.85], rot: [0, side * Math.PI / 2, 0] });
   }
 
   // rear outlet: pipe, tap wheel, hose and the usual puddle-maker
@@ -62,5 +66,11 @@ export function build({ seed = 1 } = {}) {
     b.box(0.34, 0.5, 0.04, P.black, { at: [x, 0.7, -2.5 - rnd() * 0.01] });
   }
 
+  if (model === 2) {
+    for (const x of [-0.9, 0.9]) b.box(0.05, 0.1, 1.3, P.steel, { at: [x, 2.6, 1.77] });
+    b.box(1.5, 0.35, 0.9, P.jute, { at: [0, 2.725, 1.7] }); // tarpaulin bundle on the cab roof
+    b.box(1.4, 0.4, 0.05, P.yellow, { at: [0.3, 0.98, -2.62] });
+    b.sign('HORN OK PLEASE', 1.32, 0.3, 0xf3bd2f, 0xb3261e, { at: [0.3, 0.98, -2.65], rot: [0, Math.PI, 0] });
+  }
   return b.build(meta.name);
 }

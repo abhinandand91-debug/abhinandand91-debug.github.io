@@ -1,4 +1,5 @@
 import { Builder, PALETTE as P, seeded } from '../kit/core.js';
+import { rooftop } from '../kit/rooftop.js';
 
 export const meta = { id: 'sweet-shop', name: 'Sweet shop', footprint: [4, 4], maxTriangles: 3200 };
 
@@ -36,6 +37,7 @@ export function build({ seed = 1 } = {}) {
   b.sign(NAMES[seed % NAMES.length], 3.6, 0.6, 0x8c1f2b, 0xffd66b, { at: [0, 2.95, 1.21] });
   b.awning(3.9, 0.8, 0.28, P.orange, P.white, { at: [0, 2.55, 1.2], stripes: 12 });
   b.box(4, 0.14, 3.2, P.white, { at: [0, 3.39, -0.2] });
+  rooftop(b, (seed - 1) % 3, 3.46, wall); // three roof models by seed: bare, water tank and dish, rooftop room
   for (let i = 0; i < 7; i++) b.box(0.35, 0.35, 0.15, wall, { at: [-1.8 + i * 0.6, 3.63, 1.2] });
   for (let i = 0; i < 11; i++) b.ball(0.07, i % 2 ? P.orange : P.yellow, { at: [-1.75 + i * 0.35, 3.38, 1.45], glow: true });
 

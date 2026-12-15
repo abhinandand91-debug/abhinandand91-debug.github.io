@@ -1,4 +1,5 @@
 import { Builder, PALETTE as P, seeded } from '../kit/core.js';
+import { rooftop } from '../kit/rooftop.js';
 
 export const meta = { id: 'tailor-shop', name: 'Tailor shop', footprint: [4, 3.4], maxTriangles: 2500 };
 
@@ -79,6 +80,7 @@ export function build({ seed = 1 } = {}) {
   b.awning(3.9, 0.35, 0.15, cloth, P.white, { at: [0, 2.55, 1.2], stripes: 12 });
   b.box(4, 0.14, 3.2, P.white, { at: [0, 3.39, -0.2] });
   b.box(4, 0.3, 0.15, wall, { at: [0, 3.6, 1.2] });
+  rooftop(b, (seed - 1) % 3, 3.46, wall); // three roof models by seed: bare, water tank and dish, rooftop room
 
   const group = b.build(meta.name);
   group.userData.light = [0, 2.0, -0.3];

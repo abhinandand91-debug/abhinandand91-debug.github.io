@@ -120,7 +120,7 @@
       {
         id: "teen-patti", group: "indie", title: "Teen Patti Poker Royale", genre: "Card game",
         studio: "Independent", platform: "WebGL", status: "Playable on itch.io",
-        img: "teen-patti-royale.jpg", shots: ["teen-patti-1", "teen-patti-2", "teen-patti-3"],
+        img: "teen-patti-royale.jpg", shots: ["teen-patti-4", "teen-patti-5", "teen-patti-1", "teen-patti-6", "teen-patti-7", "teen-patti-2", "teen-patti-3"],
         tech: ["Unity", "C#", "Bots", "WebGL"],
         summary: "The classic Indian three-card game at a luxury private table, against four sharp bots.",
         contribution: ["Game rules, bot opponents, side show, levels and a card collection, built end to end."],
@@ -129,7 +129,7 @@
       {
         id: "bubble-pip", group: "indie", title: "Bubble Pip", genre: "Bubble shooter",
         studio: "Independent", platform: "WebGL", status: "Playable on itch.io",
-        img: "bubble-pip.jpg", shots: ["bubble-pip-1", "bubble-pip-2", "bubble-pip-3"],
+        img: "bubble-pip.jpg", shots: ["bubble-pip-1", "bubble-pip-2", "bubble-pip-3", "bubble-pip-4", "bubble-pip-5", "bubble-pip-6"],
         tech: ["Unity", "C#", "Puzzle", "WebGL"],
         summary: "Aim, bounce and pop: help Pip the red-panda wizard clear 60 levels of bubbles across four worlds.",
         contribution: ["Aiming with bounces, combos, obstacles, a world map and 60 levels."],
@@ -147,7 +147,7 @@
       {
         id: "onet", group: "indie", title: "Onet Connect", genre: "Tile puzzle",
         studio: "Independent", platform: "Android, WebGL (YouTube Playables)", status: "Playable on itch.io · source public",
-        img: "onet-connect.jpg", shots: ["onet-1", "onet-2", "onet-3"],
+        img: "onet-connect.jpg", shots: ["onet-7", "onet-1", "onet-4", "onet-5", "onet-6", "onet-2", "onet-3"],
         tech: ["Unity", "C#", "Tests", "WebGL", "JavaScript bridge"],
         summary: "Match animal pairs with paths of up to three lines. 60 solver-checked levels, boosters and a gravity twist.",
         contribution: [
@@ -159,7 +159,7 @@
       {
         id: "mega-merge", group: "indie", title: "Mega Merge 2048", genre: "Merge puzzle",
         studio: "JS Studio (my label)", platform: "Android, WebGL", status: "Playable on itch.io",
-        img: "mega-merge-2048.jpg", shots: ["mega-merge-1", "mega-merge-2", "mega-merge-3"],
+        img: "mega-merge-2048.jpg", shots: ["mega-merge-4", "mega-merge-1", "mega-merge-5", "mega-merge-2", "mega-merge-6", "mega-merge-3"],
         tech: ["Unity", "C#", "Android"],
         summary: "Shoot numbered blocks, chain merges and build huge combos up to 2048 and beyond.",
         contribution: ["Builds, store listing, privacy policy and release, on my own label."],
@@ -177,7 +177,7 @@
       {
         id: "royal-vault", group: "indie", title: "Royal Vault", genre: "Premium slot game",
         studio: "Independent", platform: "Unity and Cocos Creator", status: "Own project",
-        img: "cover-royalvault.jpg", shots: ["royal-vault-1", "royal-vault-2", "royal-vault-3"],
+        img: "cover-royalvault.jpg", shots: ["royal-vault-4", "royal-vault-9", "royal-vault-5", "royal-vault-6", "royal-vault-7", "royal-vault-8", "royal-vault-10"],
         tech: ["Unity", "C#", "Slots", "Figma AI"],
         summary: "A premium slot game with free spins, big wins and a treasury board.",
         contribution: ["Symbols, frame, logo and story backdrops generated with Figma AI and finished by hand; glow, paylines and light rays drawn in code."],
@@ -204,7 +204,7 @@
       {
         id: "spades", group: "proto", title: "Spades Duel", genre: "1v1 multiplayer card game",
         studio: "Prototype", platform: "Android, WebGL", status: "Prototype · bot-tested",
-        img: "cover-spades.jpg", shots: ["spades-1", "spades-2", "spades-3"],
+        img: "cover-spades.jpg", shots: ["spades-1", "spades-2", "spades-4", "spades-3", "spades-5", "spades-6"],
         tech: ["Unity", "C#", "TypeScript", "Socket.IO", "Bots", "AI agents"],
         summary: "A 1v1 card game with one rule-bending power card per round, built AI-first from a one-page design in a day.",
         contribution: [

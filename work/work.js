@@ -58,7 +58,7 @@
 
   function detail(game) {
     const media = game.shots?.length
-      ? `<div class="gallery">${game.shots.map((s, i) => `<img src="img/games/${esc(s)}.jpg" alt="${esc(game.title)} screenshot ${i + 1}" loading="lazy">`).join("")}</div>`
+      ? `<div class="strip gallery" aria-label="${esc(game.title)} screenshots">${game.shots.map((s, i) => `<img src="img/games/${esc(s)}.jpg" alt="${esc(game.title)} screenshot ${i + 1}" loading="lazy">`).join("")}</div>`
       : cover(game, "dlg-cover");
     const facts = [["Studio", game.studio], ["Period", game.period], ["Platform", game.platform], ["Status", game.status]]
       .filter(([, v]) => v)
@@ -86,12 +86,94 @@
     const game = byId[btn.dataset.game];
     $("#dlg-title").textContent = game.title;
     $("#dlg-body").innerHTML = detail(game);
+    $$("#dlg-body .strip").forEach(slider);
     dialog.showModal();
     $("#dlg-body").scrollTop = 0;
   });
   $(".dlg-close").addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", (ev) => {
     if (ev.target === dialog || ev.target.closest("[data-close]")) dialog.close(); // backdrop or case-study link
+  });
+
+  // ── gameplay screenshots from every game that has them ──
+  // One shot from each game in turn, so the first screen shows variety
+  const withShots = W.games.filter((g) => g.shots?.length);
+  const longest = Math.max(...withShots.map((g) => g.shots.length));
+  const gameplay = [];
+  for (let round = 0; round < longest; round++) {
+    withShots.forEach((game) => {
+      const shot = game.shots[round];
+      if (shot) gameplay.push(`<figure><img src="img/games/${esc(shot)}.jpg" alt="${esc(game.title)} gameplay" loading="lazy"><figcaption>${esc(game.title)}</figcaption></figure>`);
+    });
+  }
+  $("#gameplay-strip").innerHTML = gameplay.join("");
+
+  // ── slides: arrows, counter and arrow keys over a swipeable strip ──
+  function slider(strip) {
+    if (strip.dataset.ready) return;
+    strip.dataset.ready = "1";
+    strip.tabIndex = 0;
+    const box = document.createElement("div");
+    box.className = "slides";
+    strip.before(box);
+    box.append(strip);
+    box.insertAdjacentHTML("beforeend",
+      `<button class="slide-btn prev" type="button" aria-label="Previous screenshot">‹</button>` +
+      `<button class="slide-btn next" type="button" aria-label="Next screenshot">›</button>` +
+      `<span class="slide-count" aria-live="polite"></span>`);
+    const prev = $(".prev", box);
+    const next = $(".next", box);
+    const count = $(".slide-count", box);
+    const items = () => [...strip.children];
+
+    function currentIndex() {
+      let index = 0;
+      items().forEach((item, itemIndex) => {
+        if (item.offsetLeft <= strip.scrollLeft + 4) index = itemIndex;
+      });
+      return index;
+    }
+
+    function atEnd() {
+      return strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 4;
+    }
+
+    function update() {
+      const total = items().length;
+      const shown = atEnd() ? total : currentIndex() + 1;
+      count.textContent = `${shown} / ${total}`;
+      prev.disabled = strip.scrollLeft <= 4;
+      next.disabled = atEnd();
+    }
+
+    function go(step) {
+      const list = items();
+      const target = Math.min(list.length - 1, Math.max(0, currentIndex() + step));
+      strip.scrollTo({ left: list[target].offsetLeft, behavior: "smooth" });
+    }
+
+    prev.addEventListener("click", () => go(-1));
+    next.addEventListener("click", () => go(1));
+    strip.addEventListener("keydown", (ev) => {
+      if (ev.key === "ArrowRight") { ev.preventDefault(); go(1); }
+      if (ev.key === "ArrowLeft") { ev.preventDefault(); go(-1); }
+    });
+    strip.addEventListener("scroll", () => requestAnimationFrame(update), { passive: true });
+    strip.addEventListener("load", update, true);
+    window.addEventListener("resize", update);
+    update();
+  }
+  $$(".strip").forEach(slider);
+
+  // ── whole covers: the image fits, a blurred copy fills the frame ──
+  $$(".mosaic figure, .gcard .media").forEach((frame) => {
+    const img = $("img", frame);
+    if (!img) return;
+    const backdrop = img.cloneNode();
+    backdrop.className = "backdrop";
+    backdrop.alt = "";
+    backdrop.setAttribute("aria-hidden", "true");
+    frame.prepend(backdrop);
   });
 
   // ── mobile menu ──

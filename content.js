@@ -161,6 +161,12 @@ window.CONTENT = {
       links: [{ label: "GITHUB", href: GH + "AddrKit" }],
     },
     {
+      title: "ServerLink", layer: "network", img: "assets/cover-serverlink.jpg", icon: "plug", dir: "tools", source: "github",
+      text: "Client connection layer for server-authoritative Unity games: reconnect with backoff, session resume with event replay, requests resent with the same id so the server acts once, heartbeat that catches dead sockets, and telemetry for every drop and resume. 29 C# tests and a Node.js reference server.",
+      tags: ["Unity", "C#", "Socket.IO", "Node.js", "UPM"],
+      links: [{ label: "GITHUB", href: GH + "serverlink-unity" }],
+    },
+    {
       title: "Script Monk", layer: "tools", img: "assets/cover-scriptmonk-banner.jpg", icon: "plug", dir: "tools", source: "private",
       text: "A Unity editor tool that maps a project's C# architecture with Roslyn: dependency and call graphs, a Game Flow view that explains startup, per-frame work, events and design patterns, and insights that say what to fix and why. Runs in the editor or in CI.",
       tags: ["Unity", "C#", "Roslyn", "Editor tools", "CI"],
@@ -235,7 +241,7 @@ window.CONTENT = {
     { from: "12.2025", to: "07.2026", company: "Agapi", icon: "cherry", role: "Senior Game Developer", place: "Dubai, UAE",
       points: ["Slot game from concept to release", "Cocos Creator + TypeScript", "Client-server API contracts with backend"] },
     { from: "08.2026", to: "PRESENT", company: "Independent", icon: "rocket", role: "Agentic-first games & Unity tools", place: "Remote",
-      points: ["2 games on Google Play, 6 on itch.io", "Open-source UPM packages: LiveOpsKit, AddrKit", "Frame Guru: Unity performance tool, on sale on itch.io and Gumroad", "Script Monk: Roslyn architecture analyser for Unity", "Spades Duel: client, server and bots from a one-page design in a day"] },
+      points: ["2 games on Google Play, 6 on itch.io", "Open-source UPM packages: ServerLink, LiveOpsKit, AddrKit", "Frame Guru: Unity performance tool, on sale on itch.io and Gumroad", "Script Monk: Roslyn architecture analyser for Unity", "Spades Duel: client, server and bots from a one-page design in a day"] },
   ],
 
   // The five layers of the page, top of the stack first

@@ -27,9 +27,6 @@
         <a href="#home">Home</a>
         <a href="#games">Games</a>
         <a href="#tools">Developer tools</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
@@ -41,23 +38,14 @@
       <div class="wrap">
         <div class="hero-grid">
           <div>
-            <p class="eyebrow">Abhinandan Dharmadhikari · India · open to relocation or remote</p>
+            <p class="eyebrow">Abhinandan Dharmadhikari · Work samples</p>
             <h1>Senior Game Engineer</h1>
             <p class="focus">Unity<span>|</span>Multiplayer architecture<span>|</span>C#<span>|</span>AI-assisted development</p>
             <p class="intro">I build scalable gameplay systems, multiplayer experiences, reusable Unity frameworks and developer productivity tools.</p>
             <div class="hero-actions">
               <a class="btn btn-primary" href="#games">View my work</a>
               <a class="btn" href="#tools">Explore developer tools</a>
-              <a class="btn" href="#contact">Contact me</a>
             </div>
-            <ul class="highlights">
-              <li>10+ years of game development</li>
-              <li>Unity and C# specialist</li>
-              <li>Multiplayer game architecture</li>
-              <li>Gameplay systems and optimisation</li>
-              <li>Reusable developer tools</li>
-              <li>AI-assisted engineering workflows</li>
-            </ul>
           </div>
           <div class="mosaic" aria-label="Selected games">
             <figure><img src="../assets/teen-patti-royale.jpg" alt="Teen Patti Poker Royale title screen" width="900" height="714"><figcaption>Teen Patti Poker Royale · independent</figcaption></figure>
@@ -90,6 +78,10 @@
           <button type="button" data-filter="proto" aria-pressed="false">Prototypes</button>
         </div>
         <div id="game-groups"></div>
+
+        <h3 class="sub-title" id="gameplay">Gameplay screenshots</h3>
+        <p class="sub-lede">Captured from the builds. Use the arrows, swipe, or the arrow keys.</p>
+        <div class="strip" id="gameplay-strip" aria-label="Gameplay screenshots"></div>
 
         <h3 class="sub-title" id="case-studies">Case studies from shipped games</h3>
         <p class="sub-lede">From my work at Mobile Premier League (MPL), a real-money gaming platform with 90M+ users.</p>
@@ -329,128 +321,30 @@
 
         <h3 class="sub-title">Open-source and smaller tools</h3>
         <div class="mini-tools">
+          <div class="mini"><img src="../assets/cover-serverlink.jpg" alt="ServerLink reconnect flow" loading="lazy" width="1000" height="562"><div><b>ServerLink</b><p>Connection layer for server-authoritative games: reconnect, session resume, requests applied once, ordered events and telemetry.</p><a href="https://github.com/abhinandand91-debug/serverlink-unity" target="_blank" rel="noopener">GitHub ↗</a></div></div>
           <div class="mini"><img src="../assets/cover-liveopskit.jpg" alt="LiveOpsKit release checker" loading="lazy" width="1000" height="456"><div><b>LiveOpsKit</b><p>Release checker that blocks dev builds, staging URLs and debug keystores; live-event config validator; Time Travel clock.</p><a href="https://github.com/abhinandand91-debug/LiveOpsKit" target="_blank" rel="noopener">GitHub ↗</a></div></div>
           <div class="mini"><img src="../assets/cover-addrkit.jpg" alt="AddrKit for Unity Addressables" loading="lazy" width="1000" height="666"><div><b>AddrKit</b><p>A layer on Addressables: one-line async/await loading, automatic release, typed keys and a memory leak debugger.</p><a href="https://github.com/abhinandand91-debug/AddrKit" target="_blank" rel="noopener">GitHub ↗</a></div></div>
           <div class="mini"><img src="../assets/cover-perfmonitor.jpg" alt="Unity Perf Monitor overlay" loading="lazy" width="1000" height="562"><div><b>Unity Perf Monitor</b><p>In-game overlay that names the bottleneck and fails CI when a build gets slower.</p><a href="https://github.com/abhinandand91-debug/unity-perf-monitor" target="_blank" rel="noopener">GitHub ↗</a></div></div>
           <div class="mini"><img src="../assets/cover-sfg.jpg" alt="Serialized Field Guard" loading="lazy" width="1000" height="666"><div><b>Serialized Field Guard</b><p>Detects renamed serialized fields, counts the assets they would break and adds FormerlySerializedAs automatically.</p><span class="private-note">Private · demo on request</span></div></div>
         </div>
-      </div>
-    </section>
-
-    <!-- ── Experience ── -->
-    <section class="block" id="experience" data-section>
-      <div class="wrap">
-        <p class="kicker">03 / Experience</p>
-        <h2 class="sec-title">Experience</h2>
-        <p class="lede">10+ years across live mobile games, real-money multiplayer, simulation and tools.</p>
-
-        <ol class="timeline">
-          <li>
-            <div class="job-head"><h3>Indie games, Unity packages and AI-first projects</h3><span class="org">Independent · JS Studio</span></div>
-            <p class="job-when">Aug 2026 – Present · Remote</p>
-            <ul class="job-list">
-              <li>Games on itch.io, and Google Play releases of Mega Merge 2048 and Ultimate Bingo (builds, listings, privacy policies, Play Billing).</li>
-              <li>Onet Connect for Android and WebGL (YouTube Playables) from one codebase, with a JavaScript bridge.</li>
-              <li>Reusable modules (wallet, daily rewards, save, timers, GameKit UI) shared across puzzle, slot, shooter and racing prototypes.</li>
-              <li>Frame Guru on the Unity Asset Store; Script Monk, LiveOpsKit and AddrKit.</li>
-            </ul>
-          </li>
-          <li>
-            <div class="job-head"><h3>Senior Game Developer</h3><span class="org">Agapi</span></div>
-            <p class="job-when">Dec 2025 – Jul 2026 · Dubai, UAE</p>
-            <ul class="job-list">
-              <li>Delivered a mobile slot game from concept to release on a tight deadline, in Cocos Creator and TypeScript, an engine I picked up on the job.</li>
-              <li>Built the core game flow and a modular gameplay framework so new developers could contribute faster.</li>
-              <li>Defined client-server request and response contracts with the backend team; shipped Android and WebGL from one codebase.</li>
-            </ul>
-          </li>
-          <li class="key">
-            <div class="job-head"><h3>Senior Development Engineer III</h3><span class="org">Mobile Premier League (MPL)</span></div>
-            <p class="job-when">Feb 2022 – Oct 2025 · Bangalore, India</p>
-            <p class="job-sum">Live real-time multiplayer games and shared SDK work in Unity and C# for India and the US (platform with 90M+ users), in a Scrum team with product, design, backend and QA.</p>
-            <div class="subrole"><h4>Bingo: real-time multiplayer<span>Dec 2024 – Oct 2025</span></h4>
-              <ul class="job-list">
-                <li>Matchmaking for <b>100K+ matches a day</b> on socket-based multiplayer, at <b>under 150 ms</b> average latency.</li>
-                <li>Bot detection for anti-cheat; rendering and asset-loading optimisation for low-end devices.</li>
-                <li>Node.js backend APIs alongside the Unity client, owning both sides of the contract; supported live releases.</li>
-              </ul></div>
-            <div class="subrole"><h4>Winpatti: multiplayer 3 Card Poker<span>Feb 2022 – Dec 2024</span></h4>
-              <ul class="job-list">
-                <li>Server-authoritative game model so players could not tamper with game state.</li>
-                <li>Client-server sync that kept games playable on slow, unstable connections.</li>
-                <li>Frame rate raised from <b>28 to 52 FPS</b> on mid-range Android.</li>
-              </ul></div>
-            <div class="subrole"><h4>Unity SDK and native integration</h4>
-              <ul class="job-list">
-                <li>A shared SDK bridging native Android and iOS with Unity, used across MPL's games, with APIs teams could adopt without reworking code.</li>
-                <li>Code review and architecture discussions across the native and Unity layers.</li>
-              </ul></div>
-          </li>
-          <li>
-            <div class="job-head"><h3>Autonomy Researcher (Unity Developer)</h3><span class="org">New Space Research and Technologies</span></div>
-            <p class="job-when">Aug 2020 – Mar 2022 · Bangalore, India</p>
-            <ul class="job-list">
-              <li>Owned the architecture of a 3D combat flight simulator used to train defence personnel, with enemy AI trained using Unity ML-Agents.</li>
-              <li>Drone simulation systems; low-latency controls with UDP networking and Rewired input; LODs and rendering optimisation for a steady frame rate.</li>
-            </ul>
-          </li>
-          <li class="key">
-            <div class="job-head"><h3>Game Developer → Senior Game Developer</h3><span class="org">99 Games</span></div>
-            <p class="job-when">Nov 2015 – Aug 2020 · Udupi, India</p>
-            <p class="job-sum">Joined as Game Developer and was promoted to Senior Game Developer. Simulation, runner and puzzle games shipped and updated on Google Play and the App Store.</p>
-            <ul class="job-list">
-              <li><strong>Star Chef</strong> (live service): gameplay systems, UI and Spine animation; 3 years of LiveOps; Unity IAP, AdMob and Firebase Analytics; Node.js backend APIs; faster asset loading.</li>
-              <li><strong>Sheroes</strong> (Mogul): resource management, construction, character simulation and progression. <strong>Dhoom 3</strong>: procedural tracks, object pooling, difficulty curves.</li>
-              <li><strong>Fruit Link</strong> and <strong>Bubble Shooter</strong>: core gameplay, procedural levels, scoring, and bots for balancing and hack detection.</li>
-              <li>Unity Editor tools used across projects: level generators, an art-to-prefab pipeline, and Jenkins CI build automation for Android and iOS. Mentored junior developers.</li>
-            </ul>
-          </li>
-        </ol>
-
-        <h3 class="sub-title">Speaking and teaching</h3>
-        <div class="talks">
-          <div class="talk"><span>2018 · Conference talk</span><b>Game Programming Design Patterns</b><p>India Game Developer Conference (IGDC), Hyderabad.</p></div>
-          <div class="talk"><span>2018–19 · Guest lecturer</span><b>Game development for engineering students</b><p>NITTE College and MIT Manipal.</p></div>
+        <div class="strip" aria-label="Open-source tool screenshots">
+          <figure><a href="img/tools/serverlink-1.jpg" target="_blank"><img src="img/tools/serverlink-1.jpg" alt="ServerLink: drop, reconnect, resume and replay" loading="lazy"></a><figcaption>ServerLink: drop, reconnect, resume and replay</figcaption></figure>
+          <figure><a href="img/tools/addrkit-1.jpg" target="_blank"><img src="img/tools/addrkit-1.jpg" alt="AddrKit" loading="lazy"></a><figcaption>AddrKit</figcaption></figure>
+          <figure><a href="img/tools/addrkit-2.jpg" target="_blank"><img src="img/tools/addrkit-2.jpg" alt="AddrKit" loading="lazy"></a><figcaption>AddrKit</figcaption></figure>
+          <figure><a href="img/tools/addrkit-3.jpg" target="_blank"><img src="img/tools/addrkit-3.jpg" alt="AddrKit" loading="lazy"></a><figcaption>AddrKit</figcaption></figure>
+          <figure><a href="img/tools/addrkit-4.jpg" target="_blank"><img src="img/tools/addrkit-4.jpg" alt="AddrKit" loading="lazy"></a><figcaption>AddrKit</figcaption></figure>
+          <figure><a href="img/tools/addrkit-5.jpg" target="_blank"><img src="img/tools/addrkit-5.jpg" alt="AddrKit" loading="lazy"></a><figcaption>AddrKit</figcaption></figure>
+          <figure><a href="img/tools/addrkit-6.jpg" target="_blank"><img src="img/tools/addrkit-6.jpg" alt="AddrKit" loading="lazy"></a><figcaption>AddrKit</figcaption></figure>
+          <figure><a href="img/tools/perf-1.jpg" target="_blank"><img src="img/tools/perf-1.jpg" alt="Unity Perf Monitor: within budget" loading="lazy"></a><figcaption>Unity Perf Monitor: within budget</figcaption></figure>
+          <figure><a href="img/tools/perf-2.jpg" target="_blank"><img src="img/tools/perf-2.jpg" alt="Unity Perf Monitor: GPU bound" loading="lazy"></a><figcaption>Unity Perf Monitor: GPU bound</figcaption></figure>
+          <figure><a href="img/tools/perf-3.jpg" target="_blank"><img src="img/tools/perf-3.jpg" alt="Unity Perf Monitor: main thread bound" loading="lazy"></a><figcaption>Unity Perf Monitor: main thread bound</figcaption></figure>
+          <figure><a href="img/tools/sfg-1.jpg" target="_blank"><img src="img/tools/sfg-1.jpg" alt="Serialized Field Guard: the silent bug" loading="lazy"></a><figcaption>Serialized Field Guard: the silent bug</figcaption></figure>
+          <figure><a href="img/tools/sfg-2.jpg" target="_blank"><img src="img/tools/sfg-2.jpg" alt="Serialized Field Guard: diff and fix" loading="lazy"></a><figcaption>Serialized Field Guard: diff and fix</figcaption></figure>
+          <figure><a href="img/tools/sfg-3.jpg" target="_blank"><img src="img/tools/sfg-3.jpg" alt="Serialized Field Guard: features" loading="lazy"></a><figcaption>Serialized Field Guard: features</figcaption></figure>
         </div>
       </div>
     </section>
 
-    <!-- ── Skills ── -->
-    <section class="block" id="skills" data-section>
-      <div class="wrap">
-        <p class="kicker">04 / Skills</p>
-        <h2 class="sec-title">Technical skills</h2>
-        <p class="lede">What I use in production.</p>
-        <div class="skill-grid">
-          <div class="skill"><h3>Game development</h3><ul class="chips"><li class="chip">Unity (2D, 3D)</li><li class="chip">C#</li><li class="chip">C / C++</li><li class="chip">Cocos Creator</li><li class="chip">TypeScript</li><li class="chip">LibGDX</li><li class="chip">Spine</li><li class="chip">ML-Agents</li></ul></div>
-          <div class="skill"><h3>Multiplayer and networking</h3><ul class="chips"><li class="chip">Server-authoritative state</li><li class="chip">Matchmaking</li><li class="chip">Anti-cheat</li><li class="chip">Photon</li><li class="chip">Mirror</li><li class="chip">WebSockets</li><li class="chip">Socket.IO</li><li class="chip">TCP / UDP</li></ul></div>
-          <div class="skill"><h3>Architecture</h3><ul class="chips"><li class="chip">SOLID</li><li class="chip">Design patterns</li><li class="chip">Dependency injection</li><li class="chip">Modular architecture</li><li class="chip">ScriptableObjects</li><li class="chip">Addressables</li><li class="chip">UPM packages</li></ul></div>
-          <div class="skill"><h3>Performance</h3><ul class="chips"><li class="chip">Unity Profiler</li><li class="chip">Job System</li><li class="chip">Burst</li><li class="chip">DOTS / ECS</li><li class="chip">Memory and allocation control</li><li class="chip">Object pooling</li><li class="chip">Low-end device tuning</li></ul></div>
-          <div class="skill"><h3>Live games</h3><ul class="chips"><li class="chip">LiveOps</li><li class="chip">Unity IAP</li><li class="chip">Google Play Billing</li><li class="chip">AdMob</li><li class="chip">Firebase Analytics</li><li class="chip">Crashlytics</li></ul></div>
-          <div class="skill"><h3>Backend and platform</h3><ul class="chips"><li class="chip">Node.js</li><li class="chip">Express</li><li class="chip">PostgreSQL</li><li class="chip">Prisma</li><li class="chip">REST APIs</li><li class="chip">Native Android / iOS bridging</li><li class="chip">Kotlin</li></ul></div>
-          <div class="skill"><h3>Tools and delivery</h3><ul class="chips"><li class="chip">Git</li><li class="chip">Jenkins CI</li><li class="chip">Rider</li><li class="chip">Android Studio</li><li class="chip">Xcode</li><li class="chip">Unity build automation</li></ul></div>
-          <div class="skill"><h3>AI-assisted development</h3><ul class="chips"><li class="chip">Claude Code</li><li class="chip">Cursor</li><li class="chip">Gemini</li><li class="chip">AI Studio</li><li class="chip">Figma AI</li><li class="chip">Agent rules and skills</li></ul></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── Contact ── -->
-    <section class="block contact" id="contact" data-section>
-      <div class="wrap">
-        <p class="kicker">05 / Contact</p>
-        <h2>Have a game engineering challenge or an interesting opportunity? Let's connect.</h2>
-        <div class="contact-links">
-          <a class="btn btn-primary" href="mailto:abhinandand91@gmail.com">abhinandand91@gmail.com</a>
-          <a class="btn" href="https://www.linkedin.com/in/abhinandand91" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn" href="https://github.com/abhinandand91-debug" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn" href="https://xstonecold.itch.io/" target="_blank" rel="noopener">itch.io</a>
-        </div>
-        <div class="focus-box">
-          <b>Current focus</b>
-          <p>Senior Unity, multiplayer and game-tools roles. Open to relocating (Dubai / UAE and worldwide) or remote; available immediately.</p>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer class="site-foot">

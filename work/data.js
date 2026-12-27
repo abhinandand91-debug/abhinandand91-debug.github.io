@@ -79,7 +79,7 @@
     // Public source only. Private repositories are not listed.
     code: [
       { name: "onet-connect-unity-showcase", text: "Onet Connect in Unity 6: pure C# rules, 60 solver-checked levels, code-generated art and effects, tests." },
-      { name: "RoyalVault", text: "A 1920s art deco slot game in Unity 6: data-driven machines, plug-in features, 95% RTP maths, boot and game scenes." },
+      { name: "RoyalVault", text: "A 5-reel slot in Unity 6: a plain C# rules engine, plug-in features, a maths analysis window, UI Toolkit console and pay table, two looks." },
       { name: "serverlink-unity", text: "Client connection layer for server-authoritative games: reconnect, session resume, requests applied once, ordered events." },
       { name: "AddrKit", text: "A toolkit on top of Unity Addressables: one-line loading, automatic release, generated keys, analyzer and debug tools." },
       { name: "LiveOpsKit", text: "Editor tools that stop LiveOps and release mistakes: release checker, live-event config validator, time travel clock." },
@@ -254,11 +254,11 @@
       },
       {
         id: "royal-vault", group: "indie", title: "Royal Vault", genre: "Premium slot game",
-        studio: "Independent", platform: "Unity and Cocos Creator", status: "Own project",
+        studio: "Independent", platform: "Unity 6", status: "Own project",
         img: "cover-royalvault.jpg", shots: ["royal-vault-4", "royal-vault-9", "royal-vault-5", "royal-vault-6", "royal-vault-7", "royal-vault-8", "royal-vault-10"],
-        tech: ["Unity", "C#", "Slots", "Figma AI"],
-        summary: "A premium slot game with free spins, big wins and a treasury board.",
-        contribution: ["Symbols, frame, logo and story backdrops generated with Figma AI and finished by hand; glow, paylines and light rays drawn in code."],
+        tech: ["Unity", "C#", "UI Toolkit", "Slots", "Figma AI"],
+        summary: "A 5-reel slot with free spins, a pick bonus, a gamble and three jackpots, in two looks from one code base.",
+        contribution: ["Slot rules, sessions and maths analysis in plain C#, separate from Unity and reusable in other slots.", "Reusable UI Toolkit controls, dialogs and skins, used for the console, jackpots and pay table.", "Symbols, frame, logo and story backdrops generated with Figma AI and finished by hand; glow, paylines and light rays drawn in code."],
         links: [["Source", GH + "RoyalVault"]],
       },
       {

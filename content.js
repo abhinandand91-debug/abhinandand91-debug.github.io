@@ -198,14 +198,16 @@ window.CONTENT = {
       tags: ["Unity", "C#", "Physics", "Vehicles"],
     },
     {
-      title: "Royal Vault", layer: "client", dir: "games", source: "private", img: "assets/cover-royalvault.jpg",
-      text: "A premium slot game whose symbols, frame, logo and story backdrops were generated with Figma AI and finished by hand; glow, paylines and light rays are drawn in code.",
-      tags: ["Unity", "C#", "Slots", "Figma AI"],
+      title: "Royal Vault", layer: "client", dir: "games", source: "github", img: "assets/cover-royalvault.jpg",
+      text: "A 5-reel slot in Unity 6 with free spins, a pick bonus and three jackpots. The rules are a separate plain C# engine, the console and pay table use UI Toolkit, and one code base runs two looks and two machines. Art generated with Figma AI and finished by hand.",
+      tags: ["Unity", "C#", "Slots", "UI Toolkit", "Figma AI"],
+      links: [{ label: "GITHUB", href: GH + "RoyalVault" }],
     },
     {
-      title: "Slot Machines (3×5 and 3×3)", layer: "client", img: "assets/cover-slots.jpg", icon: "cherry", dir: "games", source: "private",
+      title: "Slot Machines (3×5 and 3×3)", layer: "client", img: "assets/cover-slots.jpg", icon: "cherry", dir: "games", source: "github",
       text: "Classic 20-payline slot machines in Unity 6 with clean, SOLID C#, code-generated placeholder art and sound, and tests. Also ported to Cocos Creator 3.8 in TypeScript.",
       tags: ["Unity", "C#", "Cocos Creator", "TypeScript", "Tests"],
+      links: [{ label: "UNITY 3×5", href: GH + "slot-3x5-unity-showcase" }, { label: "UNITY 3×3", href: GH + "slot-3x3-unity-showcase" }, { label: "COCOS 3×5", href: GH + "slot-3x5-cocos-showcase" }],
     },
     {
       title: "1947", layer: "client", img: "assets/cover-1947.jpg", icon: "rocket", dir: "games", source: "private",

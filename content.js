@@ -201,7 +201,7 @@ window.CONTENT = {
       title: "Royal Vault", layer: "client", dir: "games", source: "github", img: "assets/cover-royalvault.jpg",
       text: "A 5-reel slot in Unity 6 with free spins, a pick bonus and three jackpots. The rules are a separate plain C# engine, the console and pay table use UI Toolkit, and one code base runs two looks and two machines. Art generated with Figma AI and finished by hand.",
       tags: ["Unity", "C#", "Slots", "UI Toolkit", "Figma AI"],
-      links: [{ label: "GITHUB", href: GH + "RoyalVault" }],
+      links: [{ label: "PLAY ON ITCH", href: ITCH + "royal-vault" }, { label: "GITHUB", href: GH + "RoyalVault" }],
     },
     {
       title: "Slot Machines (3×5 and 3×3)", layer: "client", img: "assets/cover-slots.jpg", icon: "cherry", dir: "games", source: "github",

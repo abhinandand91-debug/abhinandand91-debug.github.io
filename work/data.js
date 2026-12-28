@@ -259,7 +259,7 @@
         tech: ["Unity", "C#", "UI Toolkit", "Slots", "Figma AI"],
         summary: "A 5-reel slot with free spins, a pick bonus, a gamble and three jackpots, in two looks from one code base.",
         contribution: ["Slot rules, sessions and maths analysis in plain C#, separate from Unity and reusable in other slots.", "Reusable UI Toolkit controls, dialogs and skins, used for the console, jackpots and pay table.", "Symbols, frame, logo and story backdrops generated with Figma AI and finished by hand; glow, paylines and light rays drawn in code."],
-        links: [["Source", GH + "RoyalVault"]],
+        links: [["Play on itch.io", ITCH + "royal-vault"], ["Source", GH + "RoyalVault"]],
       },
       {
         id: "slots", group: "indie", title: "Slot Machines (3×5 and 3×3)", genre: "Classic slots",

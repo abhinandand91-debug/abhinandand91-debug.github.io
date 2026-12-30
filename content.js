@@ -11,13 +11,24 @@ window.CONTENT = {
   tagline: "I build across the whole stack: the Unity client, real-time networking, Node.js and TypeScript backends with payments, native Android apps and the tools that keep it all fast. 10+ years in C#, 9+ mobile games shipped.",
   location: "Sangli, India · Open to relocation worldwide or remote · Available immediately",
   // Used by the LinkedIn-style page (index.html / profile.js); classic.html ignores these
-  headline: "Senior Full-Stack and Unity Developer | Live Games, Multiplayer, C# | AI-first prototyping | Author of Frame Guru and Script Monk",
+  headline: "Senior Full-Stack and Unity Developer | Slot and Real-Money Games, Multiplayer, C# | AI-first prototyping | Author of Frame Guru and Script Monk",
   cover: "assets/cover-aipipeline.jpg",
-  statline: "10+ years in Unity & C# · 9+ mobile games shipped · 100K+ multiplayer matches a day",
+  statline: "10+ years in Unity & C# · 4+ years on slot and real-money games · 9+ mobile games shipped · 100K+ multiplayer matches a day",
   about: [
     "Senior full-stack and Unity developer with 10+ years in C# and 9+ mobile games shipped, including titles at Mobile Premier League (MPL, 90M+ users). I build across the whole stack: the Unity client, real-time multiplayer running 100K+ matches a day at under 150 ms, Node.js and TypeScript backends with payments, native Android apps, and the tools that keep it all fast.",
     "Today I work AI-first. AI coding agents run on written project rules and reusable skills; tests, bot simulation and my own review gate every change. That is how Spades Duel went from a one-page design to a playable client, server and bots in a day, and how I build Unity tools like Frame Guru and Script Monk for other developers.",
   ],
+  // "Slot and casino games" section on index.html. `games` are titles of projects below.
+  slots: {
+    text: "More than four years on slot and real-money games, from reels and win evaluation to server-authoritative play.",
+    points: [
+      { title: "Agapi, Dubai: slot game", text: "Built from concept to release in Cocos Creator and TypeScript: reel spin and stop, win evaluation, free spins and bonus features, on Android and WebGL." },
+      { title: "Mobile Premier League: real-money games", text: "Winpatti (3 Card Poker) on a server-authoritative model players could not tamper with, and bingo at 100K+ matches a day." },
+      { title: "My own slots and slot maths", text: "Reel strips, paylines, free spins, pick bonuses and jackpots, with RTP and hit rate measured over a million simulated spins." },
+    ],
+    games: ["SlotKit", "Royal Vault", "Pirate Cove"],
+    page: "slots/",
+  },
   showreel: { src: "assets/showreel.mp4", poster: "assets/showreel-poster.jpg", title: "Showreel: how I build games with AI", text: "4 minutes: my AI setup and rules, the idea-to-playable pipeline, Spades Duel, AI art with Figma, editor automation, the games, and Frame Guru and Script Monk." },
   featured: ["Frame Guru", "Script Monk", "Spades Duel"], // titles of projects below
   aiSkills: ["Claude Code", "Cursor", "Project rules (CLAUDE.md)", "Reusable agent skills", "Bot simulation & replay tests", "Figma AI", "Figma Make", "Roslyn analysis"],
@@ -198,6 +209,18 @@ window.CONTENT = {
       tags: ["Unity", "C#", "Physics", "Vehicles"],
     },
     {
+      title: "SlotKit", layer: "client", dir: "games", source: "github", img: "slots/img/kit-demo.jpg",
+      text: "An open-source slot library. One JSON file defines the reels, pays and features, and Unity and Cocos Creator give the same results from it. Play it and test the maths in the browser.",
+      tags: ["Slots", "C#", "TypeScript", "Cocos Creator", "Tests"],
+      links: [{ label: "PLAY DEMO", href: "slots/" }, { label: "GITHUB", href: GH + "SlotKit" }],
+    },
+    {
+      title: "Pirate Cove", layer: "client", dir: "games", source: "github", img: "slots/img/pirate-4_treasure.jpg",
+      text: "A 3D 5×3 slot in Unity 6 and Blender, at first-playable stage. The reels really turn, and chests open and throw coins when three or more land on a line.",
+      tags: ["Unity", "C#", "Slots", "Blender", "3D"],
+      links: [{ label: "GITHUB", href: GH + "PirateCove" }],
+    },
+    {
       title: "Royal Vault", layer: "client", dir: "games", source: "github", img: "assets/cover-royalvault.jpg",
       text: "A 5-reel slot in Unity 6 with free spins, a pick bonus and three jackpots. The rules are a separate plain C# engine, the console and pay table use UI Toolkit, and one code base runs two looks and two machines. Art generated with Figma AI and finished by hand.",
       tags: ["Unity", "C#", "Slots", "UI Toolkit", "Figma AI"],
@@ -239,9 +262,9 @@ window.CONTENT = {
     { from: "08.2020", to: "03.2022", company: "New Space Research", icon: "plane", role: "Autonomy Researcher", place: "Bangalore, India",
       points: ["Owned combat flight simulator architecture", "Enemy AI with Unity ML-Agents", "Drone simulation over UDP"] },
     { from: "02.2022", to: "10.2025", company: "Mobile Premier League", link: "https://www.mpl.live/", icon: "users", role: "Senior Development Engineer III", place: "Bangalore, India",
-      points: ["100K+ matches/day under 150 ms", "Node.js APIs alongside the Unity client", "Server-authoritative poker", "Unity SDK for native Android/iOS"] },
+      points: ["100K+ matches/day under 150 ms", "Node.js APIs alongside the Unity client", "Real-money 3 Card Poker on a server-authoritative model", "Unity SDK for native Android/iOS"] },
     { from: "12.2025", to: "07.2026", company: "Agapi", icon: "cherry", role: "Senior Game Developer", place: "Dubai, UAE",
-      points: ["Slot game from concept to release", "Cocos Creator + TypeScript", "Client-server API contracts with backend"] },
+      points: ["Slot game from concept to release, on Android and WebGL", "Reel spin and stop, win evaluation, free spins and bonus features", "Cocos Creator + TypeScript", "Client-server API contracts with backend"] },
     { from: "08.2026", to: "PRESENT", company: "Independent", icon: "rocket", role: "Agentic-first games & Unity tools", place: "Remote",
       points: ["2 games on Google Play, 6 on itch.io", "Open-source UPM packages: ServerLink, LiveOpsKit, AddrKit", "Frame Guru: Unity performance tool, on sale on itch.io and Gumroad", "Script Monk: Roslyn architecture analyser for Unity", "Spades Duel: client, server and bots from a one-page design in a day"] },
   ],

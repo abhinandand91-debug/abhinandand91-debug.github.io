@@ -17,7 +17,7 @@
   $("location").textContent = C.location;
   $("statline").textContent = C.statline || C.stats.map((s) => `${s.n} ${s.l}`).join(" · ");
   $("mail-btn").href = `mailto:${C.email}`;
-  const openTo = "Senior Unity, full-stack game, prototype and multiplayer roles. Open to relocating (Dubai / UAE and worldwide) or remote; available immediately.";
+  const openTo = "Senior Unity, slot and casino game, full-stack, prototype and multiplayer roles. Open to relocating (Dubai / UAE and worldwide) or remote; available immediately.";
   $("open-to").innerHTML = `<b>Open to work</b>${esc(openTo)}`;
 
   // about
@@ -29,11 +29,18 @@
     $("reel").src = r.src; $("reel").poster = r.poster;
     $("reel-title").textContent = r.title; $("reel-text").textContent = r.text;
   } else { document.querySelector(".reel").remove(); }
-  $("feat-row").innerHTML = (C.featured || []).map((t) => byTitle[t]).filter(Boolean).map((p) => {
+  const renderCards = (titles) => (titles || []).map((title) => byTitle[title]).filter(Boolean).map((p) => {
     const href = p.links?.[0]?.href || "#projects";
     const ext = href.startsWith("http") ? ' target="_blank" rel="noopener"' : "";
     return `<a class="feat" href="${esc(href)}"${ext}>${p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy">` : ""}<div><b>${esc(p.title)}</b><span>${esc(p.text)}</span></div></a>`;
   }).join("");
+  $("feat-row").innerHTML = renderCards(C.featured);
+
+  // slot and casino games
+  $("slot-text").textContent = C.slots.text;
+  $("slot-points").innerHTML = C.slots.points.map((point) => `<li><b>${esc(point.title)}</b> ${esc(point.text)}</li>`).join("");
+  $("slot-row").innerHTML = renderCards(C.slots.games);
+  $("slot-more").href = C.slots.page;
 
   // experience, newest first
   $("exp").innerHTML = [...C.experience].reverse().map((e) => `

@@ -1,0 +1,35 @@
+{
+  "formatVersion": 1,
+  "name": "Classic 3x3",
+  "reels": 3,
+  "rows": 3,
+  "symbols": [
+    {"id": "seven", "kind": "regular", "pays": [{"matches": 3, "multiplier": 100}]},
+    {"id": "bell", "kind": "regular", "pays": [{"matches": 3, "multiplier": 40}]},
+    {"id": "bar", "kind": "regular", "pays": [{"matches": 3, "multiplier": 25}]},
+    {"id": "orange", "kind": "regular", "pays": [{"matches": 3, "multiplier": 10}]},
+    {"id": "lemon", "kind": "regular", "pays": [{"matches": 3, "multiplier": 8}]},
+    {"id": "cherry", "kind": "regular", "pays": [{"matches": 3, "multiplier": 5}]},
+    {"id": "wild", "kind": "wild", "pays": [{"matches": 3, "multiplier": 250}]}
+  ],
+  "reelStrips": [
+    {"symbols": ["bar", "seven", "cherry", "lemon", "bar", "lemon", "wild", "cherry", "bar", "bell", "lemon", "cherry", "orange", "bell", "seven", "orange", "cherry", "bell", "orange", "lemon", "cherry", "orange"]},
+    {"symbols": ["lemon", "bell", "bar", "seven", "orange", "bar", "cherry", "wild", "orange", "lemon", "cherry", "lemon", "orange", "seven", "lemon", "cherry", "bar", "orange", "bell", "cherry", "bell", "cherry"]},
+    {"symbols": ["orange", "lemon", "bar", "bell", "seven", "cherry", "bell", "cherry", "bar", "bell", "bar", "orange", "lemon", "seven", "wild", "cherry", "lemon", "orange", "lemon", "cherry", "orange", "cherry"]}
+  ],
+  "paylines": [
+    {"rows": [1, 1, 1]},
+    {"rows": [0, 0, 0]},
+    {"rows": [2, 2, 2]},
+    {"rows": [0, 1, 2]},
+    {"rows": [2, 1, 0]}
+  ],
+  "lineBets": [1, 2, 5, 10, 25],
+  "defaultLineBet": 5,
+  "startBalance": 5000,
+  "winLevels": {
+    "big": 10,
+    "mega": 25,
+    "epic": 50
+  }
+}

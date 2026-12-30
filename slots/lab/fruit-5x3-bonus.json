@@ -1,0 +1,83 @@
+{
+  "formatVersion": 1,
+  "name": "Fruit 5x3 Bonus",
+  "reels": 5,
+  "rows": 3,
+  "symbols": [
+    {"id": "seven", "kind": "regular", "pays": [{"matches": 3, "multiplier": 60}, {"matches": 4, "multiplier": 250}, {"matches": 5, "multiplier": 1200}]},
+    {"id": "bell", "kind": "regular", "pays": [{"matches": 3, "multiplier": 30}, {"matches": 4, "multiplier": 120}, {"matches": 5, "multiplier": 500}]},
+    {"id": "bar", "kind": "regular", "pays": [{"matches": 3, "multiplier": 20}, {"matches": 4, "multiplier": 65}, {"matches": 5, "multiplier": 250}]},
+    {"id": "grape", "kind": "regular", "pays": [{"matches": 3, "multiplier": 15}, {"matches": 4, "multiplier": 50}, {"matches": 5, "multiplier": 200}]},
+    {"id": "orange", "kind": "regular", "pays": [{"matches": 3, "multiplier": 10}, {"matches": 4, "multiplier": 30}, {"matches": 5, "multiplier": 125}]},
+    {"id": "lemon", "kind": "regular", "pays": [{"matches": 3, "multiplier": 10}, {"matches": 4, "multiplier": 30}, {"matches": 5, "multiplier": 125}]},
+    {"id": "cherry", "kind": "regular", "pays": [{"matches": 3, "multiplier": 6}, {"matches": 4, "multiplier": 20}, {"matches": 5, "multiplier": 80}]},
+    {"id": "wild", "kind": "wild", "pays": []},
+    {"id": "star", "kind": "scatter", "pays": [{"matches": 3, "multiplier": 2}, {"matches": 4, "multiplier": 10}, {"matches": 5, "multiplier": 50}]},
+    {"id": "diamond", "kind": "special", "pays": []},
+    {"id": "chest", "kind": "special", "pays": []}
+  ],
+  "reelStrips": [
+    {"symbols": ["grape", "cherry", "bell", "seven", "bar", "orange", "bar", "orange", "lemon", "cherry", "grape", "bar", "cherry", "chest", "grape", "orange", "lemon", "cherry", "lemon", "seven", "bell", "lemon", "chest", "diamond", "bell", "star", "cherry", "orange", "grape", "orange", "cherry", "bar", "lemon"]},
+    {"symbols": ["lemon", "bell", "orange", "cherry", "bar", "lemon", "bar", "seven", "orange", "cherry", "seven", "grape", "lemon", "wild", "bell", "cherry", "lemon", "star", "orange", "grape", "cherry", "bell", "wild", "orange", "bar", "grape", "lemon", "cherry", "bar", "diamond", "orange", "grape", "cherry"]},
+    {"symbols": ["lemon", "diamond", "grape", "seven", "bell", "grape", "seven", "grape", "cherry", "bell", "lemon", "bar", "orange", "lemon", "wild", "orange", "bar", "chest", "bar", "cherry", "star", "cherry", "bar", "cherry", "orange", "cherry", "grape", "wild", "orange", "chest", "lemon", "orange", "lemon", "cherry", "bell"]},
+    {"symbols": ["cherry", "lemon", "diamond", "wild", "cherry", "bar", "lemon", "bar", "seven", "bell", "orange", "grape", "orange", "grape", "cherry", "wild", "lemon", "grape", "lemon", "bell", "bar", "cherry", "seven", "star", "cherry", "orange", "cherry", "lemon", "bar", "orange", "grape", "orange", "bell"]},
+    {"symbols": ["bar", "cherry", "lemon", "grape", "cherry", "star", "bell", "grape", "cherry", "orange", "lemon", "orange", "bell", "bar", "chest", "cherry", "orange", "lemon", "seven", "lemon", "seven", "grape", "bell", "bar", "grape", "diamond", "orange", "cherry", "bar", "cherry", "orange", "chest", "lemon"]}
+  ],
+  "paylines": [
+    {"rows": [1, 1, 1, 1, 1]},
+    {"rows": [0, 0, 0, 0, 0]},
+    {"rows": [2, 2, 2, 2, 2]},
+    {"rows": [0, 1, 2, 1, 0]},
+    {"rows": [2, 1, 0, 1, 2]},
+    {"rows": [0, 0, 1, 2, 2]},
+    {"rows": [2, 2, 1, 0, 0]},
+    {"rows": [1, 0, 0, 0, 1]},
+    {"rows": [1, 2, 2, 2, 1]},
+    {"rows": [1, 0, 1, 0, 1]},
+    {"rows": [1, 2, 1, 2, 1]},
+    {"rows": [0, 1, 0, 1, 0]},
+    {"rows": [2, 1, 2, 1, 2]},
+    {"rows": [1, 1, 0, 1, 1]},
+    {"rows": [1, 1, 2, 1, 1]},
+    {"rows": [0, 1, 1, 1, 0]},
+    {"rows": [2, 1, 1, 1, 2]},
+    {"rows": [0, 2, 0, 2, 0]},
+    {"rows": [2, 0, 2, 0, 2]},
+    {"rows": [0, 2, 2, 2, 0]}
+  ],
+  "lineBets": [1, 2, 5, 10, 25],
+  "defaultLineBet": 2,
+  "startBalance": 10000,
+  "winLevels": {
+    "big": 10,
+    "mega": 25,
+    "epic": 50
+  },
+  "freeSpins": {
+    "winMultiplier": 2,
+    "awards": [
+      { "scatters": 3, "spins": 8 },
+      { "scatters": 4, "spins": 12 },
+      { "scatters": 5, "spins": 20 }
+    ]
+  },
+  "jackpot": {
+    "symbol": "diamond",
+    "tiers": [
+      { "name": "MINI", "symbolCount": 3, "startValue": 50, "contributionPercent": 0.5 },
+      { "name": "GRAND", "symbolCount": 4, "startValue": 1500, "contributionPercent": 1.0 }
+    ]
+  },
+  "pickBonus": {
+    "triggerSymbol": "chest",
+    "triggerReels": [0, 2, 4],
+    "boxes": 9,
+    "picks": 3,
+    "prizes": [
+      { "totalBets": 1, "weight": 40 },
+      { "totalBets": 3, "weight": 30 },
+      { "totalBets": 5, "weight": 20 },
+      { "totalBets": 12, "weight": 10 }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Slot games and tools · Abhinandan Dharmadhikari</title>
+  <meta name="description" content="Slot game work by Abhinandan Dharmadhikari: a playable SlotKit demo, a live RTP test, Royal Vault, Pirate Cove 3D, and shipped slot and real-money game experience." />
+  <link rel="canonical" href="https://abhinandand91-debug.github.io/slots/" />
+  <meta name="theme-color" content="#0a0c10" />
+  <link rel="icon" href="../work/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://abhinandand91-debug.github.io/slots/" />
+  <meta property="og:title" content="Slot games and tools · Abhinandan Dharmadhikari" />
+  <meta property="og:description" content="Play a slot, change its maths and measure its RTP in the browser." />
+  <meta property="og:image" content="https://abhinandand91-debug.github.io/slots/img/rv-emerald_idle.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../work/work.css" />
+  <link rel="stylesheet" href="slots.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-head">
+    <div class="wrap head-in">
+      <a class="brand" href="../work/"><span class="brand-mark">AD</span><span>Abhinandan Dharmadhikari</span></a>
+      <nav class="slot-nav" aria-label="Sections">
+        <a href="#maths">Maths</a>
+        <a href="#slotkit">SlotKit</a>
+        <a href="#games">Games</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="slot-hero">
+      <div class="wrap">
+        <div class="slot-hero-text">
+          <h1>I build slot games, and the kit they are made from.</h1>
+          <p class="intro">This one is SlotKit, my open-source slot library, running in Cocos Creator and TypeScript. Press SPIN.</p>
+        </div>
+
+        <div class="cabinet">
+          <div class="cabinet-screen" id="demo-screen">
+            <button class="demo-start" id="demo-start" type="button">
+              <img src="img/kit-demo.jpg" alt="SlotKit 5x3 machine with two jackpots" width="1280" height="720" />
+              <span>Load the game (5 MB)</span>
+            </button>
+          </div>
+          <div class="cabinet-bar" role="group" aria-label="Choose a machine">
+            <button type="button" data-scene="bonus" aria-pressed="true">5×3 with bonus game</button>
+            <button type="button" data-scene="fruit" aria-pressed="false">5×3</button>
+            <button type="button" data-scene="classic" aria-pressed="false">3×3 classic</button>
+          </div>
+        </div>
+        <p class="play-note">Play money only. On a phone, turn it sideways.</p>
+      </div>
+    </section>
+
+    <section class="block" id="maths">
+      <div class="wrap">
+        <h2 class="sec-title">Change the maths. Measure it here.</h2>
+        <p class="lede">A SlotKit machine is one JSON file: symbols, strips, paylines, pays, bets and features. Edit it below and run it. Your browser plays every spin with the same TypeScript rules as the game above.</p>
+
+        <div class="lab">
+          <div class="lab-editor">
+            <div class="lab-row">
+              <label for="lab-machine">Machine</label>
+              <select id="lab-machine">
+                <option value="fruit-5x3-bonus">Fruit 5×3 with bonus</option>
+                <option value="fruit-5x3">Fruit 5×3</option>
+                <option value="classic-3x3">Classic 3×3</option>
+              </select>
+              <button class="btn btn-sm" id="lab-reset" type="button">Reset file</button>
+            </div>
+            <textarea id="lab-text" spellcheck="false" autocomplete="off" aria-label="Machine file (JSON)"></textarea>
+          </div>
+          <div class="lab-result" aria-live="polite">
+            <div class="lab-main">
+              <span class="lab-label">Return to player</span>
+              <output class="lab-rtp" id="lab-rtp">–</output>
+            </div>
+            <dl class="lab-numbers">
+              <div><dt>Hit rate</dt><dd id="lab-hit">–</dd></div>
+              <div><dt>Paid spins</dt><dd id="lab-paid">–</dd></div>
+              <div><dt>Free spins</dt><dd id="lab-free">–</dd></div>
+              <div><dt>Time</dt><dd id="lab-time">–</dd></div>
+            </dl>
+            <ul class="lab-problems" id="lab-problems" hidden></ul>
+            <button class="btn btn-primary" id="lab-run" type="button">Play 1,000,000 spins</button>
+            <p class="lab-try">Try this: delete a few symbols from a reel strip, or raise the pay for <code>seven</code>. If the file has a mistake, SlotKit says what to fix.</p>
+          </div>
+        </div>
+        <p class="play-note">Simulated result, so it moves slightly with each run's seed. The random generator is seeded for testing and is not certified for real-money play.</p>
+      </div>
+    </section>
+
+    <section class="block" id="slotkit">
+      <div class="wrap">
+        <h2 class="sec-title">SlotKit: one machine file, two engines</h2>
+        <p class="lede">Unity and Cocos Creator read the same file and must give the same reels, wins and payouts. Tests hold both to 4,500 recorded spins.</p>
+
+        <div class="split">
+          <div>
+            <ul class="plain">
+              <li><b>Outcome first.</b> The rules decide the spin before a reel moves. The screen only shows the result, which is how a client works with a remote game server.</li>
+              <li><b>Rules without an engine.</b> Plain C# and plain TypeScript, so they run in tests, in a command-line tool and on this page.</li>
+              <li><b>Features plug in.</b> Free spins, jackpots and the pick bonus use the same four moments of a spin that your own feature would.</li>
+              <li><b>Mistakes in plain words.</b> “Reel 3 has 2 symbols, but needs at least 3, one for each row.”</li>
+            </ul>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://github.com/abhinandand91-debug/SlotKit">SlotKit on GitHub</a>
+            </div>
+          </div>
+          <div>
+<pre class="code" tabindex="0" aria-label="Example SlotKit feature in TypeScript"><span class="c">// Every tenth paid spin pays double</span>
+<span class="k">export class</span> <span class="t">LuckySpinFeature</span> <span class="k">extends</span> <span class="t">SlotFeature</span>
+{
+    <span class="k">private</span> paidSpins = 0;
+
+    <span class="k">public override</span> onSpinAccepted(context: <span class="t">SpinContext</span>): <span class="k">void</span>
+    {
+        <span class="k">if</span> (!context.isFreeSpin)
+        {
+            <span class="k">this</span>.paidSpins++;
+        }
+    }
+
+    <span class="k">public override</span> onOutcomeDecided(context: <span class="t">SpinContext</span>): <span class="k">void</span>
+    {
+        <span class="k">if</span> (!context.isFreeSpin &amp;&amp; <span class="k">this</span>.paidSpins % 10 === 0)
+        {
+            context.outcome.multiplier *= 2;
+        }
+    }
+}</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="games">
+      <div class="wrap">
+        <h2 class="sec-title">Slot games</h2>
+
+        <article class="game">
+          <figure class="game-lead"><img src="img/rv-emerald_idle.jpg" alt="Royal Vault: five reels in a stone frame with three jackpots above and an Anubis guardian beside them" width="1600" height="900" loading="lazy" /></figure>
+          <div class="split">
+            <div>
+              <h3>Royal Vault</h3>
+              <p class="game-kind">5×3, 20 lines · Unity 6 · playable in the browser</p>
+              <p>A complete slot: free spins with an expanding symbol, random wilds, a pick bonus, a gamble and three progressive jackpots. One code base runs two machines and three looks.</p>
+              <p>When I added the pick bonus, I trimmed the line pays by about 5% to pay for it. The board is drawn when the spin is decided, so a player's choice changes what they see, never the odds.</p>
+              <p>It comes with Slot Math Lab, an editor window for hit rate, volatility and RTP by feature.</p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="https://xstonecold.itch.io/royal-vault">Play Royal Vault</a>
+                <a class="btn" href="https://github.com/abhinandand91-debug/RoyalVault">Source</a>
+              </div>
+            </div>
+            <div>
+              <table class="rtp-table">
+                <caption>Where the RTP comes from</caption>
+                <tbody>
+                  <tr><th scope="row">Base game</th><td><i style="--share: 81"></i></td><td>81%</td></tr>
+                  <tr><th scope="row">Free spins</th><td><i style="--share: 10"></i></td><td>10%</td></tr>
+                  <tr><th scope="row">Pick bonus</th><td><i style="--share: 4.4"></i></td><td>4.4%</td></tr>
+                  <tr class="total"><th scope="row">Total</th><td></td><td>95.5%</td></tr>
+                </tbody>
+              </table>
+              <p class="table-note">Approximate, measured over 1,000,000 paid spins. Hit rate 28.5%. Free spins about 1 in 460 spins, pick bonus about 1 in 500.</p>
+            </div>
+          </div>
+          <div class="shots">
+            <figure><img src="img/rv-emerald_big_win.jpg" alt="Royal Vault big win celebration" width="1600" height="900" loading="lazy" /><figcaption>Big win</figcaption></figure>
+            <figure><img src="img/rv-emerald_treasury.jpg" alt="Royal Vault pick bonus with twelve urns" width="1600" height="900" loading="lazy" /><figcaption>Pick bonus</figcaption></figure>
+            <figure><img src="img/rv-21_anticipation.jpg" alt="Royal Vault reels in a frame of light during anticipation" width="1920" height="1080" loading="lazy" /><figcaption>Anticipation, Art Deco look</figcaption></figure>
+          </div>
+        </article>
+
+        <article class="game">
+          <figure class="game-lead"><img src="img/pirate-4_treasure.jpg" alt="Pirate Cove: 3D reels in a ship-timber machine with open treasure chests" width="1600" height="900" loading="lazy" /></figure>
+          <h3>Pirate Cove</h3>
+          <p class="game-kind">3D slot, 5×3, 20 lines · Unity 6 and Blender · first playable</p>
+          <p class="game-text">Reels that really turn, and chests that open and throw coins when three or more land on a line. Each reel swaps meshes on six views, so spinning creates no objects, and two texture atlases cover every model. About 95.7% RTP by calculation. Sound, free spins and a bonus round are not in yet.</p>
+          <div class="hero-actions"><a class="btn" href="https://github.com/abhinandand91-debug/PirateCove">Source</a></div>
+        </article>
+
+        <article class="game">
+          <h3>Classic 5×3 in Unity and Cocos Creator</h3>
+          <p class="game-kind">20 lines · C#, then ported to TypeScript · Spine characters</p>
+          <p class="game-text">I built this slot in Unity, then ported it to Cocos Creator 3.8 with the same architecture. The Cocos version uses the Spine runtime for its characters, and its rules run in Node tests.</p>
+          <div class="hero-actions">
+            <a class="btn" href="https://github.com/abhinandand91-debug/slot-3x5-cocos-showcase">Cocos source</a>
+            <a class="btn" href="https://github.com/abhinandand91-debug/slot-3x5-unity-showcase">Unity source</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="experience">
+      <div class="wrap">
+        <h2 class="sec-title">Shipped for studios</h2>
+        <p class="lede">More than four years on slot and real-money games, in ten-plus years of game development.</p>
+        <div class="jobs">
+          <article>
+            <h3>Agapi, Dubai</h3>
+            <p class="game-kind">Mobile slot game · Cocos Creator, TypeScript · Dec 2025 – Jul 2026</p>
+            <p>From concept to release: reel spin and stop, win evaluation, free spins and bonus features. I agreed the request and response contracts with the backend team and shipped Android and WebGL from one codebase.</p>
+          </article>
+          <article>
+            <h3>Mobile Premier League</h3>
+            <p class="game-kind">Real-money 3 Card Poker and bingo · Unity, Node.js · Feb 2022 – Oct 2025</p>
+            <p>Winpatti used a server-authoritative model that players could not tamper with, and I took it from 28 to 52 FPS on mid-range Android. Bingo ran 100K+ matches a day at under 150 ms average latency.</p>
+          </article>
+          <article>
+            <h3>99 Games</h3>
+            <p class="game-kind">Star Chef and more · Unity, Spine · 2015 – 2020</p>
+            <p>Gameplay systems, UI and Spine animation for a live cooking game, with three years of LiveOps.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="contact">
+      <div class="wrap">
+        <h2 class="sec-title">Building a slot? Let's talk.</h2>
+        <p class="lede">I am available immediately, remote or relocating.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:abhinandand91@gmail.com">abhinandand91@gmail.com</a>
+          <a class="btn" href="https://www.linkedin.com/in/abhinandand91">LinkedIn</a>
+          <a class="btn" href="../assets/cv.pdf">Résumé (PDF)</a>
+          <a class="btn" href="../work/">All my work</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <span>© 2026 Abhinandan Dharmadhikari</span>
+      <span>Every demo here is play money only.</span>
+    </div>
+  </footer>
+
+  <script src="slots.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+{
+  "formatVersion": 1,
+  "name": "Fruit 5x3",
+  "reels": 5,
+  "rows": 3,
+  "symbols": [
+    {"id": "seven", "kind": "regular", "pays": [{"matches": 3, "multiplier": 60}, {"matches": 4, "multiplier": 250}, {"matches": 5, "multiplier": 1200}]},
+    {"id": "bell", "kind": "regular", "pays": [{"matches": 3, "multiplier": 30}, {"matches": 4, "multiplier": 120}, {"matches": 5, "multiplier": 500}]},
+    {"id": "bar", "kind": "regular", "pays": [{"matches": 3, "multiplier": 20}, {"matches": 4, "multiplier": 65}, {"matches": 5, "multiplier": 250}]},
+    {"id": "grape", "kind": "regular", "pays": [{"matches": 3, "multiplier": 15}, {"matches": 4, "multiplier": 50}, {"matches": 5, "multiplier": 200}]},
+    {"id": "orange", "kind": "regular", "pays": [{"matches": 3, "multiplier": 10}, {"matches": 4, "multiplier": 30}, {"matches": 5, "multiplier": 125}]},
+    {"id": "lemon", "kind": "regular", "pays": [{"matches": 3, "multiplier": 10}, {"matches": 4, "multiplier": 30}, {"matches": 5, "multiplier": 125}]},
+    {"id": "cherry", "kind": "regular", "pays": [{"matches": 3, "multiplier": 6}, {"matches": 4, "multiplier": 20}, {"matches": 5, "multiplier": 80}]},
+    {"id": "wild", "kind": "wild", "pays": []},
+    {"id": "star", "kind": "scatter", "pays": [{"matches": 3, "multiplier": 2}, {"matches": 4, "multiplier": 10}, {"matches": 5, "multiplier": 50}]}
+  ],
+  "reelStrips": [
+    {"symbols": ["grape", "cherry", "lemon", "bell", "grape", "cherry", "bar", "orange", "bar", "seven", "bar", "star", "orange", "cherry", "bell", "cherry", "grape", "seven", "lemon", "cherry", "bar", "cherry", "bell", "orange", "lemon", "orange", "lemon", "grape", "lemon", "orange"]},
+    {"symbols": ["cherry", "bar", "cherry", "grape", "cherry", "bar", "lemon", "seven", "cherry", "grape", "orange", "lemon", "seven", "wild", "bell", "cherry", "grape", "orange", "lemon", "cherry", "orange", "bell", "bar", "lemon", "grape", "wild", "lemon", "bell", "orange", "bar", "star", "orange"]},
+    {"symbols": ["star", "bar", "cherry", "wild", "bar", "cherry", "grape", "lemon", "orange", "lemon", "orange", "grape", "cherry", "lemon", "bar", "bell", "seven", "lemon", "cherry", "orange", "grape", "bell", "bar", "orange", "cherry", "bell", "wild", "seven", "grape", "lemon", "orange", "cherry"]},
+    {"symbols": ["grape", "orange", "star", "bar", "lemon", "bell", "orange", "cherry", "bar", "orange", "seven", "cherry", "wild", "cherry", "grape", "lemon", "bell", "grape", "lemon", "bar", "seven", "cherry", "orange", "lemon", "wild", "orange", "cherry", "grape", "cherry", "lemon", "bell", "bar"]},
+    {"symbols": ["star", "cherry", "seven", "bell", "cherry", "lemon", "orange", "grape", "seven", "grape", "lemon", "orange", "bar", "grape", "cherry", "orange", "bell", "bar", "bell", "lemon", "cherry", "orange", "grape", "bar", "lemon", "bar", "cherry", "orange", "lemon", "cherry"]}
+  ],
+  "paylines": [
+    {"rows": [1, 1, 1, 1, 1]},
+    {"rows": [0, 0, 0, 0, 0]},
+    {"rows": [2, 2, 2, 2, 2]},
+    {"rows": [0, 1, 2, 1, 0]},
+    {"rows": [2, 1, 0, 1, 2]},
+    {"rows": [0, 0, 1, 2, 2]},
+    {"rows": [2, 2, 1, 0, 0]},
+    {"rows": [1, 0, 0, 0, 1]},
+    {"rows": [1, 2, 2, 2, 1]},
+    {"rows": [1, 0, 1, 0, 1]},
+    {"rows": [1, 2, 1, 2, 1]},
+    {"rows": [0, 1, 0, 1, 0]},
+    {"rows": [2, 1, 2, 1, 2]},
+    {"rows": [1, 1, 0, 1, 1]},
+    {"rows": [1, 1, 2, 1, 1]},
+    {"rows": [0, 1, 1, 1, 0]},
+    {"rows": [2, 1, 1, 1, 2]},
+    {"rows": [0, 2, 0, 2, 0]},
+    {"rows": [2, 0, 2, 0, 2]},
+    {"rows": [0, 2, 2, 2, 0]}
+  ],
+  "lineBets": [1, 2, 5, 10, 25],
+  "defaultLineBet": 2,
+  "startBalance": 10000,
+  "winLevels": {
+    "big": 10,
+    "mega": 25,
+    "epic": 50
+  }
+}

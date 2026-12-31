@@ -237,16 +237,6 @@ window.CONTENT = {
       text: "A 2D vertical space shooter built with Unity.",
       tags: ["Unity", "C#", "2D"],
     },
-    {
-      title: "ToneBlaster", layer: "client", img: "assets/cover-toneblaster.jpg", imgPos: "center bottom", icon: "music", dir: "prototypes", source: "private",
-      text: "A voice-controlled artillery prototype: players hum musical notes to aim and fire. Each note maps to a ground zone, and damage depends on landing precision.",
-      tags: ["Unity", "C#", "Audio", "Pitch detection"],
-    },
-    {
-      title: "The Last Light", layer: "client", img: "assets/cover-lastlight.jpg", imgPos: "center top", icon: "flame", dir: "prototypes", source: "private",
-      text: "Colony Memory: a vertical slice built in Unity.", // TODO: one more sentence on the genre and what you built
-      tags: ["Unity", "C#"],
-    },
 
     {
       title: "Game APIs at MPL and 99 Games", layer: "server", dir: "work", source: "work",

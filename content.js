@@ -205,7 +205,7 @@ window.CONTENT = {
     },
     {
       title: "Maut Ka Kuva", layer: "client", dir: "prototypes", source: "private", img: "assets/cover-maut.jpg",
-      text: "Vehicle combat in a well of death: engine-force driving, tyre friction, drifting and weight transfer on a simulation clock ready for netcode. The same physics powers a football mode.",
+      text: "Arcade car combat in Unity 6: lock on, freeze rivals and tow them into hazard pits. Well of Death, 4v4 Team Battle with bots and 2v2 Car Football, on a plain C# simulation with 669 tests.",
       tags: ["Unity", "C#", "Physics", "Vehicles"],
     },
     {

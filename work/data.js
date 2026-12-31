@@ -87,8 +87,6 @@
       { name: "Balls99", text: "Neon Drop: a synthwave rhythm brick-breaker for Android and WebGL, with generated sprites." },
       { name: "slot-3x5-unity-showcase", text: "Classic 5-reel 20-payline slot machine in Unity 6: SOLID C#, code-generated art and sound, tests." },
       { name: "slot-3x3-unity-showcase", text: "Classic 3-reel 20-payline slot machine in Unity 6: SOLID C#, code-generated art and sound, tests." },
-      { name: "ToneBlaster", text: "Voice-controlled artillery prototype: hum a note to aim, with pitch detection mapped to ground zones." },
-      { name: "TheLastLight", text: "The Last Light: Colony Memory, a vertical slice built in Unity." },
       { name: "1947Game", text: "A 2D vertical space shooter built with Unity." },
       { name: "bubble-pip-unity-showcase", text: "Bubble Pip: a bubble shooter with 60 levels, code-drawn sprites and effects, synthesised sound and tests." },
       { name: "maut-ka-kuva-unity-showcase", text: "Maut Ka Kuva: car combat with a plain C# simulation ready for netcode and 669 tests. Licensed car models not included." },
@@ -299,22 +297,6 @@
         summary: "Vehicle combat in a well of death.",
         contribution: ["Engine-force driving, tyre friction, drifting and weight transfer on a simulation clock ready for netcode. The same physics powers a football mode."],
         links: [["Source", GH + "maut-ka-kuva-unity-showcase"]],
-      },
-      {
-        id: "toneblaster", group: "proto", title: "ToneBlaster", genre: "Voice-controlled artillery",
-        studio: "Prototype", platform: "Unity", status: "Prototype",
-        img: "cover-toneblaster.jpg", imgPos: "center bottom", tech: ["Unity", "C#", "Audio", "Pitch detection"],
-        summary: "Players hum musical notes to aim and fire.",
-        contribution: ["Each note maps to a ground zone, and damage depends on landing precision."],
-        links: [["Source", GH + "ToneBlaster"]],
-      },
-      {
-        id: "last-light", group: "proto", title: "The Last Light", genre: "Vertical slice",
-        studio: "Prototype", platform: "Unity", status: "Prototype",
-        img: "cover-lastlight.jpg", imgPos: "center top", tech: ["Unity", "C#"],
-        summary: "Colony Memory: a vertical slice built in Unity.", // TODO: one more sentence on the genre and what was built
-        contribution: [],
-        links: [["Source", GH + "TheLastLight"]],
       },
     ],
   };
